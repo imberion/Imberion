@@ -4,7 +4,7 @@
 import type { Locale } from '../i18n/index';
 import Base from '../layouts/Base.astro';
 import { ZCAL_30MIN } from '../lib/enlaces';
-import { contenidoFicha, enlazarFichas } from '../lib/catalogo';
+import { contenidoFicha, enlazarFichas, HERRAMIENTAS, nombreHerramienta, hrefFicha } from '../lib/catalogo';
 import DemoConcierge from './demos/DemoConcierge.astro';
 import DemoMarketSignal from './demos/DemoMarketSignal.astro';
 import DemoTrainingSignal from './demos/DemoTrainingSignal.astro';
@@ -70,9 +70,29 @@ const escena = (c as Record<string, any>).escena ?? null;
 const ESCENAS: Record<string, any> = { 'floor-signal': EscenaFloorSignal, 'street-signal': EscenaStreetSignal };
 const contenidoEscena = (c as Record<string, any>).escena_tienda ?? (c as Record<string, any>).escena_calle;
 const EscenaPropia = contenidoEscena ? (ESCENAS[slug] ?? null) : null;
+
+// ---------------------------------------------------------------- buscadores y agentes
+// `__description` es la descripción para buscadores (unos 155 caracteres); sin
+// ella se usa el lead del hero, como antes. El JSON-LD describe la ficha como un
+// servicio de Imberion con el mismo texto, para que buscadores y agentes lean lo
+// que dice la página y no lo infieran.
+const descripcion: string = (c as any).__description ?? c.hero_lead.replace(/<[^>]+>/g, '');
+const herramienta = HERRAMIENTAS.find((h) => h.slug === slug);
+const origenSitio = Astro.site?.origin ?? 'https://www.imberion.com';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: herramienta ? nombreHerramienta(herramienta, locale) : c.__title,
+  ...((c as any).__servicio_tipo ? { serviceType: (c as any).__servicio_tipo } : {}),
+  description: descripcion,
+  url: new URL(hrefFicha(locale, slug), origenSitio).href,
+  inLanguage: locale,
+  provider: { '@type': 'Organization', name: 'Imberion', url: origenSitio },
+};
+const cruce = (c as any).cruce ?? null;
 ---
 
-<Base title={c.__title} description={c.hero_lead} locale={locale} rutaEs={`catalogo/${slug}`}>
+<Base title={c.__title} description={descripcion} jsonld={jsonld} locale={locale} rutaEs={`catalogo/${slug}`}>
   <section class="page-hero">
     <div class="page-hero-bg"></div>
     <div class="page-hero-content">
@@ -183,6 +203,25 @@ const EscenaPropia = contenidoEscena ? (ESCENAS[slug] ?? null) : null;
   </section>
 
   {
+    // Lo que se cruza de cada visita (clave `cruce`): las fuentes que la ficha junta
+    // y la cifra que sale de juntarlas.
+    cruce && (
+      <section class="bloque cruce">
+        <div class="container">
+          <h2>{cruce.h2}</h2>
+          {cruce.p && <p class="cuerpo">{cruce.p}</p>}
+          <ol class="cruce-lista">
+            {cruce.items.map((it: any) => (
+              <li><b>{it.titulo}</b> {it.texto}</li>
+            ))}
+          </ol>
+          {cruce.cierre && <p class="cuerpo">{cruce.cierre}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
     // Casos de la tecnología (clave `casos`): evidencia de otros despliegues, sin nombres.
     (c as any).casos && (
       <section class="bloque casos">
@@ -247,6 +286,25 @@ const EscenaPropia = contenidoEscena ? (ESCENAS[slug] ?? null) : null;
         <div class="container">
           <h2>{(c as any).cumplimiento.h2}</h2>
           <p class="cuerpo">{(c as any).cumplimiento.p}</p>
+          {(c as any).cumplimiento.tabla && (
+            <div class="tabla-datos">
+              <h3>{(c as any).cumplimiento.tabla.h3}</h3>
+              <table>
+                <thead>
+                  <tr>{(c as any).cumplimiento.tabla.columnas.map((col: string) => <th scope="col">{col}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {(c as any).cumplimiento.tabla.filas.map((fila: string[]) => (
+                    <tr>
+                      <th scope="row">{fila[0]}</th>
+                      {fila.slice(1).map((celda) => <td>{celda}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              {(c as any).cumplimiento.tabla.pie && <p class="tabla-pie">{(c as any).cumplimiento.tabla.pie}</p>}
+            </div>
+          )}
           <div class="sellos">
             {(c as any).cumplimiento.sellos.map((it: any) => (
               <article class="sello">
@@ -534,6 +592,22 @@ const EscenaPropia = contenidoEscena ? (ESCENAS[slug] ?? null) : null;
 
   /* ---------- powered by ---------- */
   .notas { padding: 28px 0 34px; border-top: 1px solid var(--navy-12); }
+  .cruce-lista { margin: 22px 0 18px; padding-left: 1.2em; display: grid; gap: 12px; max-width: 760px; }
+  .cruce-lista li { line-height: 1.55; }
+  .tabla-datos { margin: 28px 0 32px; max-width: 920px; }
+  .tabla-datos h3 { margin: 0 0 12px; }
+  .tabla-datos table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .tabla-datos th, .tabla-datos td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--navy-12); }
+  .tabla-datos thead th { font-weight: 600; border-bottom: 1px solid currentColor; }
+  .tabla-datos tbody th { font-weight: 500; width: 30%; }
+  .tabla-pie { margin-top: 12px; font-size: 0.95rem; }
+  @media (max-width: 640px) {
+    .tabla-datos table, .tabla-datos thead, .tabla-datos tbody, .tabla-datos tr, .tabla-datos th, .tabla-datos td { display: block; width: auto; }
+    .tabla-datos thead { display: none; }
+    .tabla-datos tr { padding: 10px 0; border-bottom: 1px solid var(--navy-12); }
+    .tabla-datos th, .tabla-datos td { border: 0; padding: 2px 0; }
+    .tabla-datos tbody th { width: auto; font-weight: 600; }
+  }
   .notas p { max-width: 860px; font-size: 12px; line-height: 1.6; color: var(--navy-60); }
   .notas p + p { margin-top: 8px; }
   .powered { margin-top: 18px; display: flex; align-items: center; gap: 12px; }

@@ -1,6 +1,8 @@
 {
   "es": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: conversación de venta y atención en tienda | Imberion",
+    "__description": "Análisis de conversaciones de venta y de atención en tienda, cruzado con el ticket: qué diálogo vende, cuánto espera el cliente y quién se va sin comprar.",
+    "__servicio_tipo": "Análisis de conversaciones de venta y de la atención en tienda",
     "familia_label": "Signal · sensar",
     "hero_eyebrow": "Floor Signal · Familia Signal",
     "hero_h1": "Por qué el que entra a la tienda no compra, y cómo corregirlo.",
@@ -18,6 +20,25 @@
       "Surtido por tipo de tienda, según el perfil de quien entra",
       "Productos agotados en piso, detectados el mismo día"
     ],
+    "cruce": {
+      "h2": "Lo que se cruza de cada visita",
+      "p": "Floor Signal junta tres registros de la misma visita y con ellos contesta qué diálogo vende a qué perfil.",
+      "items": [
+        {
+          "titulo": "La conversación:",
+          "texto": "qué pregunta y qué ofrece el vendedor, y qué pide y qué objeta el cliente, contra el protocolo de servicio de la marca."
+        },
+        {
+          "titulo": "El piso:",
+          "texto": "cuánto espera el cliente para ser atendido, por dónde camina, quién se va sin atención y su perfil anónimo (rango de edad y género)."
+        },
+        {
+          "titulo": "El ticket:",
+          "texto": "conversión, monto y artículos de cada venta, tomados del punto de venta."
+        }
+      ],
+      "cierre": "Con los tres se calculan la conversión y el ticket de cada diálogo, por perfil, tienda y hora."
+    },
     "valor_h2": "",
     "valor_p": "",
     "sowhat": "",
@@ -139,7 +160,53 @@
     },
     "cumplimiento": {
       "h2": "Privacidad y cumplimiento",
-      "p": "La medición detecta atributos generales de quien visita la tienda (edad, sexo, tiempo de permanencia) y no identifica a nadie. El cálculo ocurre en el equipo instalado en la tienda: no se guarda ni se transmite imagen de las personas. Cada tienda lleva en la entrada un aviso de que hay medición.",
+      "p": "La medición se hace dentro de la tienda y de ahí solo salen resultados. No se graba audio ni video de nadie. Cada tienda informa con un aviso visible en la entrada, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
+      "tabla": {
+        "h3": "Qué se guarda de cada persona",
+        "columnas": [
+          "Dato",
+          "Qué queda",
+          "Cuánto tiempo"
+        ],
+        "filas": [
+          [
+            "Audio de clientes y vendedores",
+            "Nada: se convierte a texto al momento y se descarta",
+            "Segundos"
+          ],
+          [
+            "Video",
+            "Nada: se analiza en vivo",
+            "No se graba"
+          ],
+          [
+            "Lo que dice el cliente",
+            "Qué pidió u objetó, la hora, la zona y su perfil anónimo, sin su frase",
+            "Sin plazo; no permite saber quién es"
+          ],
+          [
+            "Lo que dice el vendedor que firmó su autorización",
+            "Texto con nombres, teléfonos y correos tachados",
+            "90 días"
+          ],
+          [
+            "Avance de entrenamiento de ese vendedor",
+            "Qué conductas del protocolo cumple, con su nombre",
+            "Mientras dura el servicio; se entrega a la empresa"
+          ],
+          [
+            "Huella de voz de ese vendedor",
+            "Solo en la tienda, cifrada; nunca se calcula la de un cliente",
+            "Hasta que termina el servicio o el vendedor revoca su autorización"
+          ],
+          [
+            "Lo que dice el vendedor que no firmó",
+            "Lo mismo que de un cliente",
+            "Sin plazo; no permite saber quién es"
+          ]
+        ],
+        "pie": "Los resultados por vendedor se usan para su entrenamiento, nunca para sanciones ni despidos."
+      },
       "sellos": [
         {
           "ley": "GDPR · Unión Europea",
@@ -152,9 +219,7 @@
       ]
     },
     "notas": {
-      "items": [
-        "Privacidad: no se guarda imagen de las personas. Del audio de los clientes tampoco se guarda nada; solo se registra qué buscaban y si su comentario fue positivo o negativo. La voz de los asesores sí se graba, con su consentimiento por escrito, porque es material de su entrenamiento."
-      ],
+      "items": [],
       "powered_by": {
         "label": "Powered by",
         "logo": "/marcas/xpatial/xpatial-logo-negro.svg",
@@ -163,37 +228,203 @@
     }
   },
   "en": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: in-store conversation intelligence | Imberion",
+    "__description": "In-store conversation intelligence tied to the receipt: which sales dialogues close, how long shoppers wait and who leaves without buying.",
+    "__servicio_tipo": "In-store conversation intelligence and service analytics",
     "familia_label": "Signal · sense",
     "hero_eyebrow": "Floor Signal · Signal family",
-    "hero_h1": "Traffic, path and shelf, measured with in-store cameras: existing or new.",
-    "hero_lead": "Floor Signal instruments the sales floor with in-store cameras, existing or new, and artificial intelligence running on site: traffic, path, shelf attention, product trial, attach rate and availability. The output is anonymized data; no image is stored.",
+    "hero_h1": "Why shoppers walk in and don't buy, and how to fix it.",
+    "hero_lead": "Floor Signal instruments the store and measures what the sales report can't explain: who passes by and who walks in, their profile, their path, what they ask for, which sales dialogues close and where they leave without buying. No image of any person is stored.",
     "pieza": {
       "alt": "Floor Signal dashboard with a store funnel (walks by, enters, approaches the shelf, tries on, buys), traffic composition and four readings along the bottom.",
       "pie": "The Floor Signal dashboard: the floor funnel, who walks by and the readings that trigger a decision, per store. A view of the product material, with illustrative data."
     },
-    "que_hace_h2": "What happens on the floor and never reaches the report",
-    "que_hace_p": "The model runs on the video on site and emits attributes and paths, never images. The store stops seeing only the checkout result and starts seeing the traffic composition that produced it.",
+    "que_hace_h2": "What it solves in the store",
+    "que_hace_p": "The store stops seeing only the checkout result and sees what produced it, by store and by hour.",
     "que_hace_items": [
-      "Traffic composition by hour and by store",
-      "Path through the floor and where visitors stop",
-      "Shelf attention: exposure versus trial",
-      "Product trial and attach rate",
-      "On-floor availability"
+      "Knowing whether sales drop because of traffic or because of conversion",
+      "Staff on the floor at the hours when buying shoppers come in",
+      "Shelves that attract shoppers but don't get them to try, identified",
+      "Assortment by store type, based on the profile of who walks in",
+      "Products out of stock on the floor, detected the same day"
     ],
-    "valor_h2": "From the checkout result to the cause on the floor",
-    "valor_p": "With high exposure and low trial, the problem is the shelf and not the traffic, so the fix is execution rather than spend on bringing people in. With traffic composition by hour, stores can be clustered and assortment stops being uniform across the network.",
-    "sowhat": "It separates a traffic problem from a conversion problem, and says in which store and at what hour to correct it.",
+    "cruce": {
+      "h2": "What gets linked in each visit",
+      "p": "Floor Signal joins three records of the same visit to show which dialogue sells to which shopper profile.",
+      "items": [
+        {
+          "titulo": "The conversation:",
+          "texto": "what the associate asks and offers, and what the shopper asks for and objects to, against the brand's service protocol."
+        },
+        {
+          "titulo": "The floor:",
+          "texto": "how long the shopper waits to be served, their path, who leaves unattended and their anonymous profile (age range and gender)."
+        },
+        {
+          "titulo": "The receipt:",
+          "texto": "conversion, amount and items of each sale, from the point of sale."
+        }
+      ],
+      "cierre": "Together they give conversion and ticket for each dialogue, by profile, store and hour."
+    },
+    "valor_h2": "",
+    "valor_p": "",
+    "sowhat": "",
     "industrias_h2": "Where it applies",
     "relacion_h2": "What it connects to",
     "relacion_p": "It feeds Canales & Tiendas for cluster assortment and execution standards, and Pricing & Surtido when shopper hesitation concentrates in one price range.",
     "ctastrip_h2": "What happens in the store that the sales report does not explain?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what signal exists today, what is missing, and which decision it makes possible.",
+    "ctastrip_p": "A no-commitment conversation to review what is known today about what happens in the stores. It can start with a focused pilot that already delivers results and leaves the business case ready to extend it.",
     "ctastrip_btn": "Book a Call",
-    "notas": {
+    "casos": {
+      "titulo": "Results of the floor technology",
+      "tag": "Not exhaustive",
       "items": [
-        "Privacy: no images of people are stored. No customer audio is stored either; only what they were looking for and whether their comment was positive or negative are recorded. Sales associates' voices are recorded, with their written consent, as material for their training."
+        {
+          "cifra": "+7%",
+          "unidad": "in average ticket and 250% return in three months",
+          "ctx": "Consumer electronics retailer · 92 stores",
+          "p": "Visitor profile and behavior measured continuously; pilot in five stores, then rollout to the full network."
+        },
+        {
+          "cifra": "+12%",
+          "unidad": "in sales at pilot stores and 290% return",
+          "ctx": "Beauty retail chain · 230 stores",
+          "p": "Audience analytics with content targeted by visitor profile across the network."
+        },
+        {
+          "cifra": "+10%",
+          "unidad": "more leads per month, with no extra staff",
+          "ctx": "Global personal care brand · supermarket in Mexico City",
+          "p": "Hourly traffic at a demo island, matched against promoter coverage; no video and no personal data."
+        },
+        {
+          "cifra": "84%",
+          "unidad": "of peak-hour arrivals with no staff nearby",
+          "ctx": "Sports brand · 120 m² event store",
+          "p": "7,345 visits over two days at a marathon expo, by hour and by store zone, matched against staff presence; extra staffing was calculated by hour."
+        }
       ],
+      "pie": ""
+    },
+    "entrega": {
+      "h2": "How Floor Signal works with a client",
+      "p": "Floor Signal is contracted as a service. Imberion instruments the store, analyzes what happens in it and works with leadership to decide and carry out the adjustments in each store.",
+      "items": [
+        {
+          "titulo": "Measurement in the store",
+          "texto": "Imberion instruments the store, runs the capture and looks after data quality."
+        },
+        {
+          "titulo": "Dashboard, always available",
+          "texto": "Leadership and store managers can check a dashboard with each store's indicators and findings at any time."
+        },
+        {
+          "titulo": "Follow-up sessions",
+          "texto": "Leadership meetings, at the frequency each client agrees on. Imberion presents findings and recommendations to move the business indicators, with specific actions by store: window display, staffing by hour, dialogues to train or assortment."
+        },
+        {
+          "titulo": "Supported execution",
+          "texto": "Imberion helps carry out each action and measures its effect in the following weeks. When the market changes, the measurement flags it and the adjustment starts again."
+        }
+      ]
+    },
+    "ejemplo": {
+      "h2": "What a one-store pilot answers",
+      "p": "Six questions a Floor Signal pilot answers, each by store and with the suggested action.",
+      "liga": {
+        "texto": "Floor Signal in an apparel and footwear store, with video and dashboard (in Spanish)",
+        "href": "/catalogo/floor-signal/ropa-y-calzado/"
+      },
+      "items": [
+        {
+          "titulo": "Who comes in, and when?",
+          "texto": "People by hour and by day, with age range and gender."
+        },
+        {
+          "titulo": "How long until they are served?",
+          "texto": "Time from entry until an associate serves them, and who leaves unattended."
+        },
+        {
+          "titulo": "Is the service protocol followed?",
+          "texto": "Greeting, needs question, search, try-on and close, in every interaction."
+        },
+        {
+          "titulo": "Are add-ons offered?",
+          "texto": "Add-ons and extra sales offered, matched against the receipt."
+        },
+        {
+          "titulo": "What do shoppers ask for that isn't there?",
+          "texto": "Model, color or size the shopper asked for and the store didn't have."
+        },
+        {
+          "titulo": "Is staffing enough at peak hours?",
+          "texto": "Shoppers on the floor by hour against associates on the floor."
+        }
+      ]
+    },
+    "cumplimiento": {
+      "h2": "Privacy and compliance",
+      "p": "Measurement happens inside the store, and only results leave it. No audio or video of anyone is recorded. Each store posts a visible notice at the entrance, in line with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.",
+      "tabla": {
+        "h3": "What is kept about each person",
+        "columnas": [
+          "Data",
+          "What is kept",
+          "For how long"
+        ],
+        "filas": [
+          [
+            "Shopper and associate audio",
+            "Nothing: converted to text on the spot and discarded",
+            "Seconds"
+          ],
+          [
+            "Video",
+            "Nothing: analyzed live",
+            "Not recorded"
+          ],
+          [
+            "What the shopper says",
+            "What they asked for or objected to, time, zone and anonymous profile, without their words",
+            "No limit; it cannot identify the person"
+          ],
+          [
+            "What an associate who signed their consent says",
+            "Text with names, phone numbers and emails redacted",
+            "90 days"
+          ],
+          [
+            "That associate's training progress",
+            "Which protocol behaviors they follow, with their name",
+            "For the length of the service; handed to the company"
+          ],
+          [
+            "That associate's voiceprint",
+            "Stored only in the store, encrypted; never computed for a shopper",
+            "Until the service ends or the associate withdraws consent"
+          ],
+          [
+            "What an associate who did not sign says",
+            "Same as a shopper",
+            "No limit; it cannot identify the person"
+          ]
+        ],
+        "pie": "Results by associate are used for their training, never for sanctions or dismissals."
+      },
+      "sellos": [
+        {
+          "ley": "GDPR · European Union",
+          "texto": "Impact assessment of the measurement technology by the law firm DZP in 2023: it complies with the EU data protection regulation with the in-store notice."
+        },
+        {
+          "ley": "AI Act · European Union",
+          "texto": "2025 analysis by Priority Quality Consultants: it does not fall under prohibited practices or the high-risk category."
+        }
+      ]
+    },
+    "notas": {
+      "items": [],
       "powered_by": {
         "label": "Powered by",
         "logo": "/marcas/xpatial/xpatial-logo-negro.svg",
@@ -202,37 +433,203 @@
     }
   },
   "pt": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: conversa de venda e atendimento na loja | Imberion",
+    "__description": "Análise das conversas de venda e do atendimento na loja, cruzada com o cupom: qual diálogo vende, quanto o cliente espera e quem sai sem comprar.",
+    "__servicio_tipo": "Análise de conversas de venda e do atendimento na loja",
     "familia_label": "Signal · sentir",
     "hero_eyebrow": "Floor Signal · Família Signal",
-    "hero_h1": "Tráfego, percurso e gôndola, medidos com câmeras na loja: as que já existem ou novas.",
-    "hero_lead": "Floor Signal instrumenta o piso com câmeras na loja, as que já existem ou novas, e inteligência artificial rodando no próprio local: tráfego, percurso, atenção à gôndola, experimentação de produto, venda casada e disponibilidade. A saída é dado anonimizado; nenhuma imagem é guardada.",
+    "hero_h1": "Por que quem entra na loja não compra, e como corrigir.",
+    "hero_lead": "O Floor Signal instrumenta a loja e mede o que o relatório de caixa não explica: quem passa e quem entra, de que perfil, o que percorre, o que pede, quais diálogos de valor vendem e onde sai sem comprar. Nenhuma imagem das pessoas é guardada.",
     "pieza": {
       "alt": "Painel do Floor Signal com o funil de uma loja (passa em frente, entra, se aproxima da gôndola, experimenta, compra), a composição do tráfego e quatro leituras no rodapé.",
       "pie": "O painel do Floor Signal: o funil do piso, quem passa e as leituras que disparam uma decisão, por loja. Vista do material do produto, com dados ilustrativos."
     },
-    "que_hace_h2": "O que acontece no piso e não chega ao relatório",
-    "que_hace_p": "O modelo roda sobre o vídeo no local e emite atributos e trajetórias, nunca imagens. A loja deixa de ver só o resultado do caixa e passa a ver a composição do tráfego que o produziu.",
+    "que_hace_h2": "O que resolve na loja",
+    "que_hace_p": "A loja deixa de ver só o resultado do caixa e vê o que o produziu, por loja e por hora.",
     "que_hace_items": [
-      "Composição do tráfego por hora e por loja",
-      "Percurso e onde o visitante para",
-      "Atenção à gôndola: exposição contra experimentação",
-      "Experimentação de produto e venda casada",
-      "Disponibilidade no piso"
+      "Saber se a venda cai por tráfego ou por conversão",
+      "Equipe no piso na hora em que entra quem compra",
+      "Gôndolas que atraem e não fazem o cliente experimentar, identificadas",
+      "Sortimento por tipo de loja, segundo o perfil de quem entra",
+      "Produtos em falta no piso, detectados no mesmo dia"
     ],
-    "valor_h2": "Do resultado no caixa à causa no piso",
-    "valor_p": "Com exposição alta e experimentação baixa, o problema é a gôndola e não o tráfego, e a correção é de execução, não de investimento em atrair gente. Com a composição do tráfego por hora dá para agrupar lojas e o sortimento deixa de ser uniforme para toda a rede.",
-    "sowhat": "Separa o problema de tráfego do problema de conversão, e diz em que loja e em que horário corrigir.",
+    "cruce": {
+      "h2": "O que se cruza de cada visita",
+      "p": "O Floor Signal junta três registros da mesma visita e com eles responde qual diálogo vende para qual perfil.",
+      "items": [
+        {
+          "titulo": "A conversa:",
+          "texto": "o que o vendedor pergunta e oferece, e o que o cliente pede e objeta, contra o protocolo de atendimento da marca."
+        },
+        {
+          "titulo": "O piso:",
+          "texto": "quanto o cliente espera para ser atendido, por onde anda, quem sai sem atendimento e seu perfil anônimo (faixa etária e gênero)."
+        },
+        {
+          "titulo": "O cupom:",
+          "texto": "conversão, valor e itens de cada venda, tirados do ponto de venda."
+        }
+      ],
+      "cierre": "Com os três se calculam a conversão e o tíquete de cada diálogo, por perfil, loja e hora."
+    },
+    "valor_h2": "",
+    "valor_p": "",
+    "sowhat": "",
     "industrias_h2": "Onde se aplica",
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Alimenta Canales & Tiendas para sortimento por cluster e padrões de execução, e Pricing & Surtido quando a dúvida do comprador se concentra em uma faixa de preço.",
     "ctastrip_h2": "O que acontece na loja que o relatório de vendas não explica?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos que sinal existe hoje, qual falta e que decisão isso permite tomar.",
+    "ctastrip_p": "Uma conversa sem compromisso para revisar o que se sabe hoje do que acontece nas lojas. Pode começar com um piloto delimitado que já entrega resultados e deixa pronto o caso de negócio para ampliá-lo.",
     "ctastrip_btn": "Agendar chamada",
-    "notas": {
+    "casos": {
+      "titulo": "Resultados da tecnologia de piso",
+      "tag": "Não exaustivo",
       "items": [
-        "Privacidade: nenhuma imagem das pessoas é guardada. Do áudio dos clientes também não se guarda nada; só se registra o que procuravam e se o comentário foi positivo ou negativo. A voz dos vendedores é gravada, com o consentimento por escrito deles, porque é material do seu treinamento."
+        {
+          "cifra": "+7%",
+          "unidad": "de tíquete médio e 250% de retorno em três meses",
+          "ctx": "Varejista de eletrônicos · 92 lojas",
+          "p": "Perfil e comportamento do visitante medidos de forma contínua; piloto em cinco lojas e expansão para a rede completa."
+        },
+        {
+          "cifra": "+12%",
+          "unidad": "de vendas nas lojas piloto e 290% de retorno",
+          "ctx": "Rede de varejo de beleza · 230 lojas",
+          "p": "Análise de audiência com conteúdo dirigido por perfil de visitante em toda a rede."
+        },
+        {
+          "cifra": "+10%",
+          "unidad": "de leads por mês, sem equipe extra",
+          "ctx": "Marca global de cuidados pessoais · supermercado na Cidade do México",
+          "p": "Tráfego por hora em uma ilha de demonstração, cruzado com a cobertura do promotor; sem vídeo e sem dados pessoais."
+        },
+        {
+          "cifra": "84%",
+          "unidad": "das chegadas no horário de pico, sem equipe por perto",
+          "ctx": "Marca esportiva · loja de evento de 120 m²",
+          "p": "7.345 visitas em dois dias em uma feira de maratona, por hora e por zona da loja, cruzadas com a presença da equipe; o reforço foi calculado por hora."
+        }
       ],
+      "pie": ""
+    },
+    "entrega": {
+      "h2": "Como se trabalha com o Floor Signal",
+      "p": "O Floor Signal é contratado como serviço. A Imberion instrumenta a loja, analisa o que acontece nela e acompanha a diretoria para decidir e executar os ajustes em cada loja.",
+      "items": [
+        {
+          "titulo": "Medição na loja",
+          "texto": "A Imberion instrumenta a loja, opera a captura e cuida da qualidade do dado."
+        },
+        {
+          "titulo": "Painel sempre disponível",
+          "texto": "A diretoria e os gerentes consultam a qualquer hora um painel com os indicadores e as descobertas de cada loja."
+        },
+        {
+          "titulo": "Sessões de acompanhamento",
+          "texto": "Reuniões de diretoria, com a frequência que cada cliente define. A Imberion apresenta descobertas e recomendações para mover os indicadores do negócio, com ações específicas por loja: vitrine, equipe por hora, diálogos a treinar ou sortimento."
+        },
+        {
+          "titulo": "Execução acompanhada",
+          "texto": "A Imberion ajuda a executar cada ação e mede seu efeito nas semanas seguintes. Quando o mercado muda, a medição sinaliza e o ajuste recomeça."
+        }
+      ]
+    },
+    "ejemplo": {
+      "h2": "O que um piloto em uma loja responde",
+      "p": "Seis perguntas que um piloto do Floor Signal responde, cada uma por loja e com a ação sugerida.",
+      "liga": {
+        "texto": "Floor Signal em uma loja de roupas e calçados, com vídeo e painel (em espanhol)",
+        "href": "/catalogo/floor-signal/ropa-y-calzado/"
+      },
+      "items": [
+        {
+          "titulo": "Quem entra e a que horas?",
+          "texto": "Pessoas por hora e por dia, com faixa etária e gênero."
+        },
+        {
+          "titulo": "Quanto espera para ser atendido?",
+          "texto": "Tempo desde que entra até que um vendedor o atende, e quem sai sem atendimento."
+        },
+        {
+          "titulo": "O protocolo de atendimento é seguido?",
+          "texto": "Boas-vindas, pergunta de necessidade, busca, prova e fechamento, em cada atendimento."
+        },
+        {
+          "titulo": "Os complementos são oferecidos?",
+          "texto": "Complementos e venda adicional oferecidos, cruzados com o cupom."
+        },
+        {
+          "titulo": "O que os clientes pedem que não há?",
+          "texto": "Modelo, cor ou tamanho que o cliente pediu e a loja não tinha."
+        },
+        {
+          "titulo": "A equipe dá conta nos horários de pico?",
+          "texto": "Clientes no piso por hora contra vendedores no piso."
+        }
+      ]
+    },
+    "cumplimiento": {
+      "h2": "Privacidade e conformidade",
+      "p": "A medição é feita dentro da loja e de lá só saem resultados. Não se grava áudio nem vídeo de ninguém. Cada loja informa com um aviso visível na entrada, conforme a Lei Federal de Proteção de Dados Pessoais em Posse de Particulares do México.",
+      "tabla": {
+        "h3": "O que se guarda de cada pessoa",
+        "columnas": [
+          "Dado",
+          "O que fica",
+          "Por quanto tempo"
+        ],
+        "filas": [
+          [
+            "Áudio de clientes e vendedores",
+            "Nada: é convertido em texto na hora e descartado",
+            "Segundos"
+          ],
+          [
+            "Vídeo",
+            "Nada: é analisado ao vivo",
+            "Não é gravado"
+          ],
+          [
+            "O que o cliente diz",
+            "O que pediu ou objetou, a hora, a zona e seu perfil anônimo, sem a sua frase",
+            "Sem prazo; não permite saber quem é"
+          ],
+          [
+            "O que diz o vendedor que assinou sua autorização",
+            "Texto com nomes, telefones e e-mails ocultados",
+            "90 dias"
+          ],
+          [
+            "Evolução do treinamento desse vendedor",
+            "Quais condutas do protocolo cumpre, com seu nome",
+            "Enquanto durar o serviço; é entregue à empresa"
+          ],
+          [
+            "Impressão de voz desse vendedor",
+            "Só na loja, criptografada; nunca se calcula a de um cliente",
+            "Até o fim do serviço ou até o vendedor revogar a autorização"
+          ],
+          [
+            "O que diz o vendedor que não assinou",
+            "O mesmo que de um cliente",
+            "Sem prazo; não permite saber quem é"
+          ]
+        ],
+        "pie": "Os resultados por vendedor são usados para o seu treinamento, nunca para sanções ou demissões."
+      },
+      "sellos": [
+        {
+          "ley": "GDPR · União Europeia",
+          "texto": "Avaliação de impacto da tecnologia de medição, feita pelo escritório DZP em 2023: cumpre o regulamento de proteção de dados da UE com o aviso na loja."
+        },
+        {
+          "ley": "AI Act · União Europeia",
+          "texto": "Análise de 2025 da consultoria Priority Quality Consultants: não se enquadra nas práticas proibidas nem na categoria de alto risco."
+        }
+      ]
+    },
+    "notas": {
+      "items": [],
       "powered_by": {
         "label": "Powered by",
         "logo": "/marcas/xpatial/xpatial-logo-negro.svg",
