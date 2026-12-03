@@ -1,6 +1,8 @@
 {
   "es": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: conversación de venta y atención en tienda | Imberion",
+    "__description": "Análisis de conversaciones de venta y de atención en tienda, cruzado con el ticket: qué diálogo vende, cuánto espera el cliente y quién se va sin comprar.",
+    "__servicio_tipo": "Análisis de conversaciones de venta y de la atención en tienda",
     "familia_label": "Signal · sensar",
     "hero_eyebrow": "Floor Signal · Familia Signal",
     "hero_h1": "Por qué el que entra a la tienda no compra, y cómo corregirlo.",
@@ -18,6 +20,25 @@
       "Surtido por tipo de tienda, según el perfil de quien entra",
       "Productos agotados en piso, detectados el mismo día"
     ],
+    "cruce": {
+      "h2": "Lo que se cruza de cada visita",
+      "p": "Floor Signal junta tres registros de la misma visita y con ellos contesta qué diálogo vende a qué perfil.",
+      "items": [
+        {
+          "titulo": "La conversación:",
+          "texto": "qué pregunta y qué ofrece el vendedor, y qué pide y qué objeta el cliente, contra el protocolo de servicio de la marca."
+        },
+        {
+          "titulo": "El piso:",
+          "texto": "cuánto espera el cliente para ser atendido, por dónde camina, quién se va sin atención y su perfil anónimo (rango de edad y género)."
+        },
+        {
+          "titulo": "El ticket:",
+          "texto": "conversión, monto y artículos de cada venta, tomados del punto de venta."
+        }
+      ],
+      "cierre": "Con los tres se calculan la conversión y el ticket de cada diálogo, por perfil, tienda y hora."
+    },
     "valor_h2": "",
     "valor_p": "",
     "sowhat": "",
@@ -139,7 +160,53 @@
     },
     "cumplimiento": {
       "h2": "Privacidad y cumplimiento",
-      "p": "La medición detecta atributos generales de quien visita la tienda (edad, sexo, tiempo de permanencia) y no identifica a nadie. El cálculo ocurre en el equipo instalado en la tienda: no se guarda ni se transmite imagen de las personas. Cada tienda lleva en la entrada un aviso de que hay medición.",
+      "p": "La medición se hace dentro de la tienda y de ahí solo salen resultados. No se graba audio ni video de nadie. Cada tienda informa con un aviso visible en la entrada, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
+      "tabla": {
+        "h3": "Qué se guarda de cada persona",
+        "columnas": [
+          "Dato",
+          "Qué queda",
+          "Cuánto tiempo"
+        ],
+        "filas": [
+          [
+            "Audio de clientes y vendedores",
+            "Nada: se convierte a texto al momento y se descarta",
+            "Segundos"
+          ],
+          [
+            "Video",
+            "Nada: se analiza en vivo",
+            "No se graba"
+          ],
+          [
+            "Lo que dice el cliente",
+            "Qué pidió u objetó, la hora, la zona y su perfil anónimo, sin su frase",
+            "Sin plazo; no permite saber quién es"
+          ],
+          [
+            "Lo que dice el vendedor que firmó su autorización",
+            "Texto con nombres, teléfonos y correos tachados",
+            "90 días"
+          ],
+          [
+            "Avance de entrenamiento de ese vendedor",
+            "Qué conductas del protocolo cumple, con su nombre",
+            "Mientras dura el servicio; se entrega a la empresa"
+          ],
+          [
+            "Huella de voz de ese vendedor",
+            "Solo en la tienda, cifrada; nunca se calcula la de un cliente",
+            "Hasta que termina el servicio o el vendedor revoca su autorización"
+          ],
+          [
+            "Lo que dice el vendedor que no firmó",
+            "Lo mismo que de un cliente",
+            "Sin plazo; no permite saber quién es"
+          ]
+        ],
+        "pie": "Los resultados por vendedor se usan para su entrenamiento, nunca para sanciones ni despidos."
+      },
       "sellos": [
         {
           "ley": "GDPR · Unión Europea",
@@ -152,9 +219,7 @@
       ]
     },
     "notas": {
-      "items": [
-        "Privacidad: no se guarda imagen de las personas. Del audio de los clientes tampoco se guarda nada; solo se registra qué buscaban y si su comentario fue positivo o negativo. La voz de los asesores sí se graba, con su consentimiento por escrito, porque es material de su entrenamiento."
-      ],
+      "items": [],
       "powered_by": {
         "label": "Powered by",
         "logo": "/marcas/xpatial/xpatial-logo-negro.svg",
@@ -163,11 +228,13 @@
     }
   },
   "en": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: in-store conversation intelligence | Imberion",
+    "__description": "In-store conversation intelligence tied to the receipt: which sales dialogues close, how long shoppers wait and who leaves without buying.",
+    "__servicio_tipo": "In-store conversation intelligence and service analytics",
     "familia_label": "Signal · sense",
     "hero_eyebrow": "Floor Signal · Signal family",
-    "hero_h1": "Traffic, path and shelf, measured with in-store cameras: existing or new.",
-    "hero_lead": "Floor Signal instruments the sales floor with in-store cameras, existing or new, and artificial intelligence running on site: traffic, path, shelf attention, product trial, attach rate and availability. The output is anonymized data; no image is stored.",
+    "hero_h1": "Why shoppers walk in and don't buy, and how to fix it.",
+    "hero_lead": "Floor Signal instruments the store and measures what the sales report can't explain: who passes by and who walks in, their profile, their path, what they ask for, which sales dialogues close and where they leave without buying. No image of any person is stored.",
     "pieza": {
       "alt": "Floor Signal dashboard with a store funnel (walks by, enters, approaches the shelf, tries on, buys), traffic composition and four readings along the bottom.",
       "pie": "The Floor Signal dashboard: the floor funnel, who walks by and the readings that trigger a decision, per store. A view of the product material, with illustrative data."
@@ -192,7 +259,7 @@
     "ctastrip_btn": "Book a Call",
     "notas": {
       "items": [
-        "Privacy: no images of people are stored. No customer audio is stored either; only what they were looking for and whether their comment was positive or negative are recorded. Sales associates' voices are recorded, with their written consent, as material for their training."
+        "Privacy: no audio or video of anyone is recorded. For shoppers, only what they asked for or objected to is kept, without their words. For associates who sign their consent, the text of what they said is kept for 90 days with personal data redacted, as training material."
       ],
       "powered_by": {
         "label": "Powered by",
@@ -202,11 +269,13 @@
     }
   },
   "pt": {
-    "__title": "Imberion — Floor Signal",
+    "__title": "Floor Signal: conversa de venda e atendimento na loja | Imberion",
+    "__description": "Análise das conversas de venda e do atendimento na loja, cruzada com o cupom: qual diálogo vende, quanto o cliente espera e quem sai sem comprar.",
+    "__servicio_tipo": "Análise de conversas de venda e do atendimento na loja",
     "familia_label": "Signal · sentir",
     "hero_eyebrow": "Floor Signal · Família Signal",
-    "hero_h1": "Tráfego, percurso e gôndola, medidos com câmeras na loja: as que já existem ou novas.",
-    "hero_lead": "Floor Signal instrumenta o piso com câmeras na loja, as que já existem ou novas, e inteligência artificial rodando no próprio local: tráfego, percurso, atenção à gôndola, experimentação de produto, venda casada e disponibilidade. A saída é dado anonimizado; nenhuma imagem é guardada.",
+    "hero_h1": "Por que quem entra na loja não compra, e como corrigir.",
+    "hero_lead": "O Floor Signal instrumenta a loja e mede o que o relatório de caixa não explica: quem passa e quem entra, de que perfil, o que percorre, o que pede, quais diálogos de valor vendem e onde sai sem comprar. Nenhuma imagem das pessoas é guardada.",
     "pieza": {
       "alt": "Painel do Floor Signal com o funil de uma loja (passa em frente, entra, se aproxima da gôndola, experimenta, compra), a composição do tráfego e quatro leituras no rodapé.",
       "pie": "O painel do Floor Signal: o funil do piso, quem passa e as leituras que disparam uma decisão, por loja. Vista do material do produto, com dados ilustrativos."
@@ -231,7 +300,7 @@
     "ctastrip_btn": "Agendar chamada",
     "notas": {
       "items": [
-        "Privacidade: nenhuma imagem das pessoas é guardada. Do áudio dos clientes também não se guarda nada; só se registra o que procuravam e se o comentário foi positivo ou negativo. A voz dos vendedores é gravada, com o consentimento por escrito deles, porque é material do seu treinamento."
+        "Privacidade: não se grava áudio nem vídeo de ninguém. Do cliente fica só o que pediu ou objetou, sem a sua frase. Do vendedor que assina a autorização, guarda-se o texto do que disse por 90 dias, com dados pessoais ocultados, como material de treinamento."
       ],
       "powered_by": {
         "label": "Powered by",

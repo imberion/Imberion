@@ -19,6 +19,8 @@ interface Props {
   rutaEs?: string;
   /** Página que se manda por liga y no se indexa (también va fuera del sitemap en astro.config). */
   noindex?: boolean;
+  /** Datos estructurados (schema.org) que leen buscadores y agentes. */
+  jsonld?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
@@ -27,6 +29,7 @@ const {
   locale = (Astro.currentLocale as Locale) ?? LOCALE_RAIZ,
   rutaEs = '',
   noindex = false,
+  jsonld,
 } = Astro.props;
 
 const c = comun[locale];
@@ -61,6 +64,7 @@ const alternas = (LOCALES_PUBLICADOS.length > 1 ? LOCALES_PUBLICADOS : []).map((
     <meta property="og:locale" content={OG_LOCALE[locale]} />
     <meta property="og:image" content={urlAbsoluta(origen, '/brand/og.png')} />
     <meta name="twitter:card" content="summary_large_image" />
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
