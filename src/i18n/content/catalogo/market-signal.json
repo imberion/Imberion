@@ -127,24 +127,24 @@
     "__title": "Imberion — Market Signal",
     "familia_label": "Signal · sense",
     "hero_eyebrow": "Market Signal · Signal family",
-    "hero_h1": "Price, promotion and channel pitch, read at the point of sale.",
-    "hero_lead": "Market Signal reads the real point of sale: in-store prices and promotions, the pitch the channel uses to recommend, competitors and new entrants, and uncovered market space. Imberion runs the collection; there is no operation to stand up on the client side.",
+    "hero_h1": "The price, the display and the pitch the product is sold with at every point of sale.",
+    "hero_lead": "Market Signal collects in the field what happens where the product is sold. In supermarkets and convenience stores: shelf price against the suggested price, active promotion, facings, display and stockouts. At the counter (hardware stores, auto parts stores, pharmacies and distributors): price, promotion and the brand the salesperson recommends. With that, the commercial team knows which zone, chain or distributor to act on first.",
     "pieza": {
       "alt": "Market Signal Companion window: a question about competitors in a distributor's network, answered with the movements detected and a briefing ready for the meeting.",
       "pie": "The radar, asked in plain language: what competitors are doing in a distributor's network and what to bring to the next negotiation. A view of the product material, with illustrative data."
     },
-    "que_hace_h2": "Four readings of the sales floor, live and by geography",
-    "que_hace_p": "The radar covers hundreds of points of sale and returns what happens on the shelf and at the counter, at a frequency no field team sustains. Data is collected, cleaned and kept live without connecting to the client's internal systems, so it goes live fast.",
+    "que_hace_h2": "What it solves at the point of sale",
+    "que_hace_p": "The commercial team decides with the price, the display and the recommendation observed at hundreds of points of sale, broken down by channel and by geography.",
     "que_hace_items": [
-      "Real prices and promotions, own brand and competitors",
-      "Which brand the counter recommends, and with what argument",
-      "Competitors and entrants in markets with no visibility today",
-      "Market space with no own presence or with thin portfolio",
-      "Dashboard by geography, ready for decisions"
+      "Chains, zones and products where the shelf price drifts from the suggested price",
+      "Stores with stockouts, too few facings or a display that departs from what was agreed with the chain",
+      "Distributors whose counter recommends another brand, identified by name",
+      "Competitors and entrants detected in markets with no visibility today",
+      "Action priority by channel and by zone, in a dashboard by geography"
     ],
     "valor_h2": "From signal to commercial action",
-    "valor_p": "When the shelf price drifts from list, the signal names the zone and the product, so the correction lands there instead of nationwide. When the counter pushes another brand, the signal identifies the distributor and the commercial team works that account by name.",
-    "sowhat": "It says where to adjust price, which distributor to visit, and which market to answer before share is lost.",
+    "valor_p": "When the shelf price drifts from the suggested price, the signal says which chain, which zone and which product, and the adjustment or the conversation with the chain is limited to that. When a store has stockouts or fewer facings than agreed, the field team knows which one to visit. When the counter pushes another brand, the signal identifies the distributor and the commercial team works that account by name.",
+    "sowhat": "It says where to adjust price, which stores to restock or correct and which distributor to visit before share is lost.",
     "demo": {
       "eyebrow": "Mini-demo · signal and action",
       "titulo": "Inside the dashboard",
@@ -244,31 +244,31 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It feeds Pricing & Surtido and Política Comercial with prices and terms observed in the field. Its reading of uncovered space is taken further by Whitespace Compass.",
     "ctastrip_h2": "What is happening on the floor that the report never shows?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what signal exists today, what is missing, and which decision it makes possible.",
+    "ctastrip_p": "A conversation, no commitment. We review what signal exists today, what is missing, and which decision it makes possible.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
     "__title": "Imberion — Market Signal",
     "familia_label": "Signal · sentir",
     "hero_eyebrow": "Market Signal · Família Signal",
-    "hero_h1": "Preço, promoção e discurso do canal, lidos no ponto de venda.",
-    "hero_lead": "Market Signal lê o ponto de venda real: preços e promoções no piso, o discurso com que o canal recomenda, concorrentes e entrantes, e os espaços de mercado não cobertos. A Imberion opera o levantamento; do lado do cliente não há operação a montar.",
+    "hero_h1": "O preço, a exposição e o argumento com que se vende em cada ponto de venda.",
+    "hero_lead": "O Market Signal levanta em campo o que acontece onde o produto é vendido. No autosserviço e nas lojas de conveniência: preço na gôndola contra o preço sugerido, promoção ativa, frentes, exposição e rupturas. No balcão (lojas de ferragens, autopeças, farmácias e distribuidores): preço, promoção e a marca que o vendedor recomenda. Com isso, a equipe comercial sabe em qual região, rede ou distribuidor agir primeiro.",
     "pieza": {
       "alt": "Janela do Companion do Market Signal: uma pergunta sobre a concorrência na rede de um distribuidor e a resposta com os movimentos detectados e um briefing pronto para a reunião.",
       "pie": "O radar, perguntado em linguagem natural: o que a concorrência faz na rede de um distribuidor e com o que chegar à próxima negociação. Vista do material do produto, com dados ilustrativos."
     },
-    "que_hace_h2": "Quatro leituras do piso de venda, vivas e por geografia",
-    "que_hace_p": "O radar percorre centenas de pontos de venda e devolve o que acontece na gôndola e no balcão, com uma frequência que nenhum time de campo sustenta. O dado é levantado, depurado e mantido vivo sem conexão com os sistemas internos do cliente, então entra no ar rápido.",
+    "que_hace_h2": "O que resolve no ponto de venda",
+    "que_hace_p": "A equipe comercial decide com o preço, a exposição e a recomendação observados em centenas de pontos de venda, separados por canal e por região.",
     "que_hace_items": [
-      "Preços e promoções reais, da marca própria e dos concorrentes",
-      "Que marca o balcão recomenda e com que argumento",
-      "Concorrentes e entrantes em mercados sem visibilidade hoje",
-      "Espaços de mercado sem presença própria ou sem portfólio suficiente",
-      "Painel por geografia, pronto para decidir"
+      "Redes, regiões e produtos em que o preço na gôndola se afasta do sugerido",
+      "Lojas com rupturas, poucas frentes ou exposição fora do combinado com a rede",
+      "Distribuidores cujo balcão recomenda outra marca, identificados pelo nome",
+      "Concorrentes e entrantes detectados em mercados onde hoje não há visibilidade",
+      "Prioridade de ação por canal e por região, em um painel por geografia"
     ],
     "valor_h2": "Do sinal à ação comercial",
-    "valor_p": "Quando o preço de piso se afasta da lista, o sinal diz em que zona e em que produto, e o ajuste acontece ali, não no país inteiro. Quando o balcão empurra outra marca, o sinal identifica o distribuidor e o time comercial trabalha essa conta com nome e sobrenome.",
-    "sowhat": "Diz onde ajustar preço, que distribuidor visitar e em que mercado responder antes de perder participação.",
+    "valor_p": "Quando o preço na gôndola se afasta do sugerido, o sinal diz em qual rede, em qual região e em qual produto, e o ajuste ou a conversa com a rede se limita a isso. Quando uma loja tem rupturas ou menos frentes que o combinado, a equipe de campo sabe a qual ir. Quando o balcão empurra outra marca, o sinal identifica o distribuidor e a equipe comercial trabalha essa conta pelo nome.",
+    "sowhat": "Diz onde ajustar preço, quais lojas abastecer ou corrigir e qual distribuidor visitar antes de perder participação.",
     "demo": {
       "eyebrow": "Mini-demo · sinal e ação",
       "titulo": "O painel, por dentro",
@@ -368,7 +368,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Alimenta Pricing & Surtido e Política Comercial com preços e condições observados em campo. A leitura de espaços não cobertos é aprofundada em Whitespace Compass.",
     "ctastrip_h2": "O que acontece no piso que o relatório não mostra?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos que sinal existe hoje, qual falta e que decisão isso permite tomar.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos que sinal existe hoje, qual falta e que decisão isso permite tomar.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

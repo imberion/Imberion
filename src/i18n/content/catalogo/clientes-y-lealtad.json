@@ -78,6 +78,47 @@
       "Loyalty program design: mechanics, tiers, benefits and economics",
       "Churn risk model and retention actions"
     ],
+    "casos": {
+      "titulo": "What the team has moved in retention and loyalty",
+      "tag": "Track record",
+      "items": [
+        {
+          "cifra": "17.5% → 27.3%",
+          "unidad": "EBITDA margin between 2015 and 2018",
+          "ctx": "Telecommunications operator · Costa Rica",
+          "p": "Customer segmentation and a plan for those about to cancel, within the commercial restructuring that followed the opening of the market. The team ran the P&L for 18 months."
+        },
+        {
+          "cifra": "+2 pts",
+          "unidad": "of EBITDA in the business case",
+          "ctx": "Building materials · six countries in Central America and the Caribbean",
+          "p": "Loyalty program for the distributor network: discounts each distributor earns by meeting its targets, and higher prices on the products each customer profile values most."
+        }
+      ],
+      "pie": "Projects led by team members at their previous companies. The results belong to those projects."
+    },
+    "datos": {
+      "h2": "What data the work uses",
+      "p": "The analysis needs purchases tied to a customer: a consumer with a loyalty card or, for a manufacturer, each distributor and store that buys from it. If sales are not identified today, the first step is designing how to identify the customer.",
+      "items": [
+        {
+          "titulo": "Purchases by customer",
+          "texto": "Tickets from the loyalty program, the CRM or the online store; for a manufacturer, orders by distributor or by store. With date, amount and products."
+        },
+        {
+          "titulo": "Margin by product",
+          "texto": "Margin by product or by category, to calculate each customer's value in margin and not only in sales."
+        },
+        {
+          "titulo": "Rules and cost of the current program",
+          "texto": "Accrual, redemption, expiration and what was redeemed, if there is already a program."
+        },
+        {
+          "titulo": "Contact and permissions",
+          "texto": "For a retailer, which customers agreed in the privacy notice to receive messages, and through which channel: email, SMS or WhatsApp."
+        }
+      ]
+    },
     "valor_h2": "Retention with economics, not giveaways",
     "valor_p": "The same average ticket can come from frequent low-margin customers or from occasional high-value buyers, and each group is retained with a different action. Putting economics on the loyalty program before launch avoids giving margin away to customers who were coming back anyway.",
     "sowhat": "It says which customer is worth retaining, with what benefit, and up to what cost.",
@@ -85,7 +126,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It rests on the base built by Integración de datos, and its design is executed in the channel through Imberion Concierge.",
     "ctastrip_h2": "What is the customer who is leaving today actually worth?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
+    "ctastrip_p": "A conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -102,6 +143,47 @@
       "Desenho do programa de fidelidade: mecânica, níveis, benefícios e economia",
       "Modelo de risco de churn e ações de retenção"
     ],
+    "casos": {
+      "titulo": "O que a equipe já moveu em retenção e fidelidade",
+      "tag": "Trajetória",
+      "items": [
+        {
+          "cifra": "17,5% → 27,3%",
+          "unidad": "de margem EBITDA entre 2015 e 2018",
+          "ctx": "Operadora de telecomunicações · Costa Rica",
+          "p": "Segmentação de clientes e um plano para os que estavam prestes a cancelar, dentro da reestruturação comercial que se seguiu à abertura do mercado. A equipe dirigiu o resultado (P&L) durante 18 meses."
+        },
+        {
+          "cifra": "+2 pts",
+          "unidad": "de EBITDA no caso de negócio",
+          "ctx": "Materiais de construção · seis países da América Central e do Caribe",
+          "p": "Programa de fidelidade para a rede de distribuidores: descontos que cada distribuidor ganha ao cumprir suas metas e preços mais altos nos produtos que cada perfil de cliente mais valoriza."
+        }
+      ],
+      "pie": "Projetos liderados por membros da equipe em suas empresas anteriores. Os resultados são desses projetos."
+    },
+    "datos": {
+      "h2": "Com que dados se trabalha",
+      "p": "A análise precisa de compras ligadas a um cliente: um consumidor com cartão de fidelidade ou, para um fabricante, cada distribuidor e loja que compra dele. Se a venda não é identificada hoje, o primeiro passo é desenhar como identificar o cliente.",
+      "items": [
+        {
+          "titulo": "Compras por cliente",
+          "texto": "Tickets do programa de fidelidade, do CRM ou da loja on-line; para um fabricante, pedidos por distribuidor ou por loja. Com data, valor e produtos."
+        },
+        {
+          "titulo": "Margem por produto",
+          "texto": "Margem por produto ou por categoria, para calcular o valor de cada cliente em margem e não só em venda."
+        },
+        {
+          "titulo": "Regras e custo do programa atual",
+          "texto": "Acúmulo, resgate, validade e o que foi resgatado, se já existe um programa."
+        },
+        {
+          "titulo": "Contato e permissões",
+          "texto": "Para um varejista, quais clientes aceitaram no aviso de privacidade receber mensagens e por qual canal: e-mail, SMS ou WhatsApp."
+        }
+      ]
+    },
     "valor_h2": "Retenção com economia, não com brinde",
     "valor_p": "Um mesmo ticket médio pode vir de clientes frequentes de baixa margem ou de compradores esporádicos de alto valor, e cada grupo se retém com uma ação diferente. Colocar economia no programa de fidelidade antes de lançá-lo evita dar margem a quem já voltaria.",
     "sowhat": "Diz que cliente vale a pena reter, com que benefício e até que custo.",
@@ -109,7 +191,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Apoia-se na base construída por Integración de datos e o desenho é executado no canal por meio do Imberion Concierge.",
     "ctastrip_h2": "Quanto vale o cliente que está saindo hoje?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

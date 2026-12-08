@@ -46,7 +46,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It takes prices and channel terms observed by Market Signal, and coordinates with Pricing & Surtido so that list and terms do not contradict each other.",
     "ctastrip_h2": "How much of the current discount buys anything in return?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
+    "ctastrip_p": "A conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -71,7 +71,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Toma de Market Signal os preços e condições observados no canal, e se coordena com Pricing & Surtido para que tabela e condições não se contradigam.",
     "ctastrip_h2": "Quanto do desconto vigente compra algo em troca?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

@@ -726,8 +726,688 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It feeds Pricing & Surtido with the demand observed on the street, by area and by profile. It complements Floor Signal: the street says what people in the area wear, and the floor says how much of that walks into the store, gets tried on and gets bought.",
     "ctastrip_h2": "What are the people walking past your stores wearing?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what signal exists today, what is missing, and which decision it makes possible.",
-    "ctastrip_btn": "Book a Call"
+    "ctastrip_p": "A conversation, no commitment. We review what signal exists today, what is missing, and which decision it makes possible.",
+    "ctastrip_btn": "Book a Call",
+    "escena_calle": {
+      "eyebrow": "What Street Signal looks like",
+      "h2": "From the street footage to the purchasing dashboard",
+      "nota": "Illustration with synthetic images and data. Faces are blurred and no image of people is kept. Socioeconomic level (NSE, the Mexican AMAI scale) and occupation are apparent; occupation is counted only when clothing gives it away.",
+      "tablero": "Dashboard",
+      "personas": "People observed",
+      "lecturas": "Latest readings",
+      "marcas": "Footwear · brand share",
+      "perfiles": "By profile · most frequent",
+      "accesorios": "Accessories",
+      "toma": "10-minute take",
+      "no_legible": "brand not legible",
+      "pausa": "Pause",
+      "reanudar": "Resume",
+      "lugares_titulo": "The three takes are examples. Street Signal can be collected in any public area where the audience to be measured passes, for example:",
+      "lugares": [
+        "Pedestrian corridors and historic centers",
+        "Shopping streets",
+        "University campuses",
+        "Hospitals and clinics",
+        "Subway, train and bus stations",
+        "Parks and running circuits",
+        "Markets and street markets",
+        "Museums and cultural centers",
+        "Fairgrounds and exhibitions",
+        "Tourist and beach areas",
+        "Stadiums and arenas during daytime events",
+        "Open-air shopping centers"
+      ],
+      "ocasiones": [
+        {
+          "id": "ccomercial",
+          "nombre": "Weekend",
+          "lugar": "Shopping mall",
+          "hora": "Saturday 1:00 PM",
+          "video": "/stop-motion/street-signal/ccomercial.mp4",
+          "poster": "/stop-motion/street-signal/ccomercial.jpg",
+          "pistas": "/stop-motion/street-signal/ccomercial.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/ccomercial_01.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_02.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_03.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_04.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_05.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_06.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_07.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_08.jpg"
+          ],
+          "personas": 2416,
+          "etiquetas": [
+            {
+              "id": 1,
+              "desde": 0.15,
+              "hasta": 1.75,
+              "perfil": "Woman · 18 to 24 · casual",
+              "prenda": "Black top · light wide-leg jeans",
+              "calzado": "Black sneakers with white soles",
+              "marca": "Adidas",
+              "extra": "Tote bag",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 2,
+              "desde": 1.95,
+              "hasta": 3.9,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "Olive green T-shirt · jeans",
+              "calzado": "Gray running shoes",
+              "marca": "New Balance",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 40,
+              "desde": 4.1,
+              "hasta": 6.2,
+              "perfil": "Woman · 35 to 44 · casual",
+              "prenda": "Loose white blouse · black leggings",
+              "calzado": "White sneakers",
+              "marca": "Nike",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 91,
+              "desde": 6.4,
+              "hasta": 8.4,
+              "perfil": "Man · 35 to 44 · casual",
+              "prenda": "Gray T-shirt · jeans",
+              "calzado": "Black casual shoes",
+              "marca": "",
+              "extra": "Phone in hand",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 107,
+              "desde": 8.6,
+              "hasta": 10.4,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "Sky blue short-sleeve shirt · khaki shorts",
+              "calzado": "White sneakers",
+              "marca": "On",
+              "extra": "Phone in hand",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 134,
+              "desde": 10.6,
+              "hasta": 12.6,
+              "perfil": "Man · 18 to 24 · athletic",
+              "prenda": "Mint green T-shirt · black sweatpants",
+              "calzado": "Black slip-on sneakers",
+              "marca": "",
+              "extra": "",
+              "nse": "C-",
+              "ocupacion": ""
+            },
+            {
+              "id": 69,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Woman · 18 to 24 · casual",
+              "prenda": "Yellow blouse · black pants",
+              "calzado": "White sneakers",
+              "marca": "Nike",
+              "extra": "",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 15,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "White shirt · dark jeans",
+              "calzado": "Black sneakers",
+              "marca": "",
+              "extra": "Phone in hand",
+              "nse": "C",
+              "ocupacion": ""
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              21
+            ],
+            [
+              "Adidas",
+              14
+            ],
+            [
+              "New Balance",
+              10
+            ],
+            [
+              "On",
+              4
+            ],
+            [
+              "Other legible",
+              24
+            ],
+            [
+              "Not legible",
+              27
+            ]
+          ],
+          "perfiles": [
+            [
+              "Family with children · C",
+              "jeans + T-shirt + sneakers",
+              34
+            ],
+            [
+              "Woman 18 to 24 · C",
+              "wide-leg jeans + top + sneakers",
+              29
+            ],
+            [
+              "Man 25 to 34 · C+",
+              "T-shirt + jeans + sneakers",
+              22
+            ]
+          ],
+          "accesorios": [
+            [
+              "Shopping bag",
+              38
+            ],
+            [
+              "Phone in hand",
+              33
+            ],
+            [
+              "Cap",
+              17
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              12
+            ],
+            [
+              "C+",
+              29
+            ],
+            [
+              "C",
+              38
+            ],
+            [
+              "C- and D+",
+              21
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Student",
+              8
+            ],
+            [
+              "Not distinguishable",
+              92
+            ]
+          ]
+        },
+        {
+          "id": "aeropuerto",
+          "nombre": "Travel",
+          "lugar": "Airport",
+          "hora": "Thursday 11:00 AM",
+          "video": "/stop-motion/street-signal/aeropuerto.mp4",
+          "poster": "/stop-motion/street-signal/aeropuerto.jpg",
+          "pistas": "/stop-motion/street-signal/aeropuerto.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/aeropuerto_01.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_02.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_03.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_04.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_05.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_06.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_07.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_08.jpg"
+          ],
+          "personas": 1037,
+          "etiquetas": [
+            {
+              "id": 2,
+              "desde": 0.15,
+              "hasta": 1.95,
+              "perfil": "Woman · 25 to 34 · comfortable travel",
+              "prenda": "Black jacket · jeans",
+              "calzado": "White sneakers",
+              "marca": "Nike",
+              "extra": "Backpack · travel pillow",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 3,
+              "desde": 2.0,
+              "hasta": 3.2,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "Gray sweatshirt · jeans",
+              "calzado": "Black sneakers",
+              "marca": "",
+              "extra": "Backpack · rolling suitcase",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 51,
+              "desde": 3.4,
+              "hasta": 5.0,
+              "perfil": "Woman · 25 to 34 · comfortable travel",
+              "prenda": "Gray sweatshirt · black pants",
+              "calzado": "White sneakers",
+              "marca": "",
+              "extra": "Backpack · rolling suitcase",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 96,
+              "desde": 5.1,
+              "hasta": 6.3,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "Gray T-shirt · black pants",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "Backpack · phone in hand",
+              "nse": "C+",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 93,
+              "desde": 6.5,
+              "hasta": 8.6,
+              "perfil": "Woman · 35 to 44 · comfortable travel",
+              "prenda": "Olive green jacket · beige sweatpants",
+              "calzado": "White sneakers",
+              "marca": "New Balance",
+              "extra": "Backpack",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 134,
+              "desde": 8.8,
+              "hasta": 10.3,
+              "perfil": "Man · 25 to 34 · casual",
+              "prenda": "Dark green T-shirt · black pants",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "Backpack · phone in hand",
+              "nse": "C+",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 155,
+              "desde": 10.5,
+              "hasta": 12.6,
+              "perfil": "Man · 35 to 44 · comfortable travel",
+              "prenda": "Green T-shirt · black sweatpants",
+              "calzado": "Black sneakers",
+              "marca": "On",
+              "extra": "Backpack · phone in hand",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 143,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Man · 25 to 34 · comfortable travel",
+              "prenda": "Greenish gray T-shirt · black pants",
+              "calzado": "White sneakers",
+              "marca": "Nike",
+              "extra": "Rolling suitcase",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 129,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Woman · 25 to 34 · casual",
+              "prenda": "Black sweatshirt · jeans",
+              "calzado": "White sneakers",
+              "marca": "Adidas",
+              "extra": "Backpack · phone in hand",
+              "nse": "C+",
+              "ocupacion": ""
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              17
+            ],
+            [
+              "New Balance",
+              12
+            ],
+            [
+              "Adidas",
+              11
+            ],
+            [
+              "On",
+              9
+            ],
+            [
+              "Other legible",
+              22
+            ],
+            [
+              "Not legible",
+              29
+            ]
+          ],
+          "perfiles": [
+            [
+              "Woman 25 to 34 · C+",
+              "sweatpants + sweatshirt + sneakers",
+              31
+            ],
+            [
+              "Man 35 to 44 · A/B",
+              "sweatshirt + sweatpants + sneakers",
+              26
+            ],
+            [
+              "Man 45 to 54 · A/B",
+              "suit + dress shoes",
+              14
+            ]
+          ],
+          "accesorios": [
+            [
+              "Rolling suitcase",
+              62
+            ],
+            [
+              "Backpack",
+              48
+            ],
+            [
+              "Travel pillow",
+              9
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              34
+            ],
+            [
+              "C+",
+              47
+            ],
+            [
+              "C",
+              16
+            ],
+            [
+              "C- and D+",
+              3
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Office",
+              21
+            ],
+            [
+              "Flight crew",
+              4
+            ],
+            [
+              "Not distinguishable",
+              75
+            ]
+          ]
+        },
+        {
+          "id": "oficina",
+          "nombre": "Office",
+          "lugar": "Corporate district",
+          "hora": "Tuesday 8:40 AM",
+          "video": "/stop-motion/street-signal/oficina.mp4",
+          "poster": "/stop-motion/street-signal/oficina.jpg",
+          "pistas": "/stop-motion/street-signal/oficina.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/oficina_01.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_02.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_03.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_04.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_05.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_06.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_07.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_08.jpg"
+          ],
+          "personas": 1284,
+          "etiquetas": [
+            {
+              "id": 3,
+              "desde": 0.15,
+              "hasta": 1.6,
+              "perfil": "Man · 25 to 34 · business casual",
+              "prenda": "Light blue shirt · dark gray pants",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "Backpack · phone in hand",
+              "nse": "C+",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 6,
+              "desde": 1.7,
+              "hasta": 3.2,
+              "perfil": "Woman · 25 to 34 · business casual",
+              "prenda": "Beige blazer · black pants",
+              "calzado": "White sneakers",
+              "marca": "On",
+              "extra": "Shoulder bag · coffee cup",
+              "nse": "C+",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 27,
+              "desde": 3.4,
+              "hasta": 5.3,
+              "perfil": "Woman · 25 to 34 · business casual",
+              "prenda": "White sweater · black pants",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 108,
+              "desde": 5.8,
+              "hasta": 7.6,
+              "perfil": "Man · 35 to 44 · formal",
+              "prenda": "Black suit",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "",
+              "nse": "A/B",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 131,
+              "desde": 7.8,
+              "hasta": 9.6,
+              "perfil": "Man · 25 to 34 · formal",
+              "prenda": "Navy suit",
+              "calzado": "White sneakers",
+              "marca": "Adidas",
+              "extra": "",
+              "nse": "A/B",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 139,
+              "desde": 9.7,
+              "hasta": 11.2,
+              "perfil": "Man · 25 to 34 · business casual",
+              "prenda": "Blue blazer · blue pants",
+              "calzado": "White sneakers",
+              "marca": "New Balance",
+              "extra": "Backpack",
+              "nse": "C+",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 128,
+              "desde": 11.3,
+              "hasta": 12.5,
+              "perfil": "Man · 25 to 34 · business casual",
+              "prenda": "White shirt · black pants",
+              "calzado": "Brown shoes",
+              "marca": "",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 1,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Woman · 25 to 34 · formal",
+              "prenda": "Black blazer · black pants",
+              "calzado": "Black ankle boots",
+              "marca": "",
+              "extra": "Tote bag · phone in hand",
+              "nse": "A/B",
+              "ocupacion": "Office worker"
+            },
+            {
+              "id": 48,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Man · 35 to 44 · formal",
+              "prenda": "Navy suit · white shirt",
+              "calzado": "Black shoes",
+              "marca": "",
+              "extra": "Paper bag",
+              "nse": "A/B",
+              "ocupacion": "Office worker"
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              12
+            ],
+            [
+              "Adidas",
+              8
+            ],
+            [
+              "New Balance",
+              6
+            ],
+            [
+              "On",
+              5
+            ],
+            [
+              "Other legible",
+              23
+            ],
+            [
+              "Not legible",
+              46
+            ]
+          ],
+          "perfiles": [
+            [
+              "Man 35 to 44 · A/B",
+              "suit + dress shoes",
+              38
+            ],
+            [
+              "Woman 25 to 34 · C+",
+              "blazer + wide-leg pants + ankle boots",
+              31
+            ],
+            [
+              "Man 25 to 34 · C+",
+              "shirt + pants + sneakers",
+              27
+            ]
+          ],
+          "accesorios": [
+            [
+              "Phone in hand",
+              41
+            ],
+            [
+              "Wireless earbuds",
+              36
+            ],
+            [
+              "Backpack",
+              29
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              31
+            ],
+            [
+              "C+",
+              52
+            ],
+            [
+              "C",
+              14
+            ],
+            [
+              "C- and D+",
+              3
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Office",
+              63
+            ],
+            [
+              "Security",
+              3
+            ],
+            [
+              "Not distinguishable",
+              34
+            ]
+          ]
+        }
+      ],
+      "aparente": "Apparent",
+      "perfil_k": "Apparent profile",
+      "nse_k": "NSE",
+      "ocup_k": "Occupation"
+    }
   },
   "pt": {
     "__title": "Imberion — Street Signal",
@@ -751,7 +1431,687 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Alimenta Pricing & Surtido com a demanda observada na rua, por zona e por perfil. Complementa o Floor Signal: a rua diz o que as pessoas da zona usam e o piso diz quanto disso entra na loja, é experimentado e é comprado.",
     "ctastrip_h2": "O que vestem as pessoas que passam em frente às suas lojas?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos que sinal existe hoje, qual falta e que decisão isso permite tomar.",
-    "ctastrip_btn": "Agendar chamada"
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos que sinal existe hoje, qual falta e que decisão isso permite tomar.",
+    "ctastrip_btn": "Agendar chamada",
+    "escena_calle": {
+      "eyebrow": "Como é o Street Signal",
+      "h2": "Da filmagem na rua ao painel de compras",
+      "nota": "Ilustração com imagens e dados sintéticos. Os rostos são desfocados e nenhuma imagem das pessoas é guardada. Nível socioeconômico (NSE, a escala mexicana da AMAI) e ocupação são aparentes; a ocupação só é contada quando a roupa a revela.",
+      "tablero": "Painel",
+      "personas": "Pessoas observadas",
+      "lecturas": "Últimas leituras",
+      "marcas": "Calçados · participação de marca",
+      "perfiles": "Por perfil · o que mais se repete",
+      "accesorios": "Acessórios",
+      "toma": "Tomada de 10 min",
+      "no_legible": "marca não legível",
+      "pausa": "Pausar",
+      "reanudar": "Retomar",
+      "lugares_titulo": "As três tomadas são exemplos. O Street Signal pode ser levantado em qualquer área pública por onde passe o público que se quer medir, por exemplo:",
+      "lugares": [
+        "Corredores de pedestres e centros históricos",
+        "Ruas comerciais",
+        "Campi universitários",
+        "Hospitais e clínicas",
+        "Estações de metrô, trem e ônibus",
+        "Parques e circuitos de corrida",
+        "Mercados e feiras livres",
+        "Museus e centros culturais",
+        "Centros de exposições e feiras",
+        "Zonas turísticas e de praia",
+        "Estádios e arenas em eventos diurnos",
+        "Shoppings a céu aberto"
+      ],
+      "ocasiones": [
+        {
+          "id": "ccomercial",
+          "nombre": "Fim de semana",
+          "lugar": "Shopping center",
+          "hora": "Sábado 13:00",
+          "video": "/stop-motion/street-signal/ccomercial.mp4",
+          "poster": "/stop-motion/street-signal/ccomercial.jpg",
+          "pistas": "/stop-motion/street-signal/ccomercial.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/ccomercial_01.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_02.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_03.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_04.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_05.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_06.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_07.jpg",
+            "/stop-motion/street-signal/acelerado/ccomercial_08.jpg"
+          ],
+          "personas": 2416,
+          "etiquetas": [
+            {
+              "id": 1,
+              "desde": 0.15,
+              "hasta": 1.75,
+              "perfil": "Mulher · 18 a 24 · casual",
+              "prenda": "Top preto · jeans largo claro",
+              "calzado": "Tênis preto de sola branca",
+              "marca": "Adidas",
+              "extra": "Sacola de pano",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 2,
+              "desde": 1.95,
+              "hasta": 3.9,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Camiseta verde-oliva · jeans",
+              "calzado": "Tênis de corrida cinza",
+              "marca": "New Balance",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 40,
+              "desde": 4.1,
+              "hasta": 6.2,
+              "perfil": "Mulher · 35 a 44 · casual",
+              "prenda": "Blusa branca folgada · legging preta",
+              "calzado": "Tênis branco",
+              "marca": "Nike",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 91,
+              "desde": 6.4,
+              "hasta": 8.4,
+              "perfil": "Homem · 35 a 44 · casual",
+              "prenda": "Camiseta cinza · jeans",
+              "calzado": "Sapato casual preto",
+              "marca": "",
+              "extra": "Celular na mão",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 107,
+              "desde": 8.6,
+              "hasta": 10.4,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Camisa de manga curta azul-celeste · bermuda cáqui",
+              "calzado": "Tênis branco",
+              "marca": "On",
+              "extra": "Celular na mão",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 134,
+              "desde": 10.6,
+              "hasta": 12.6,
+              "perfil": "Homem · 18 a 24 · esportivo",
+              "prenda": "Camiseta verde-menta · calça de moletom preta",
+              "calzado": "Tênis preto sem cadarço",
+              "marca": "",
+              "extra": "",
+              "nse": "C-",
+              "ocupacion": ""
+            },
+            {
+              "id": 69,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Mulher · 18 a 24 · casual",
+              "prenda": "Blusa amarela · calça preta",
+              "calzado": "Tênis branco",
+              "marca": "Nike",
+              "extra": "",
+              "nse": "C",
+              "ocupacion": ""
+            },
+            {
+              "id": 15,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Camisa branca · jeans escuro",
+              "calzado": "Tênis preto",
+              "marca": "",
+              "extra": "Celular na mão",
+              "nse": "C",
+              "ocupacion": ""
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              21
+            ],
+            [
+              "Adidas",
+              14
+            ],
+            [
+              "New Balance",
+              10
+            ],
+            [
+              "On",
+              4
+            ],
+            [
+              "Outras legíveis",
+              24
+            ],
+            [
+              "Não legível",
+              27
+            ]
+          ],
+          "perfiles": [
+            [
+              "Família com crianças · C",
+              "jeans + camiseta + tênis",
+              34
+            ],
+            [
+              "Mulher 18 a 24 · C",
+              "jeans largo + top + tênis",
+              29
+            ],
+            [
+              "Homem 25 a 34 · C+",
+              "camiseta + jeans + tênis",
+              22
+            ]
+          ],
+          "accesorios": [
+            [
+              "Sacola de compras",
+              38
+            ],
+            [
+              "Celular na mão",
+              33
+            ],
+            [
+              "Boné",
+              17
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              12
+            ],
+            [
+              "C+",
+              29
+            ],
+            [
+              "C",
+              38
+            ],
+            [
+              "C- e D+",
+              21
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Estudante",
+              8
+            ],
+            [
+              "Não identificável",
+              92
+            ]
+          ]
+        },
+        {
+          "id": "aeropuerto",
+          "nombre": "Viagem",
+          "lugar": "Aeroporto",
+          "hora": "Quinta-feira 11:00",
+          "video": "/stop-motion/street-signal/aeropuerto.mp4",
+          "poster": "/stop-motion/street-signal/aeropuerto.jpg",
+          "pistas": "/stop-motion/street-signal/aeropuerto.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/aeropuerto_01.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_02.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_03.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_04.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_05.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_06.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_07.jpg",
+            "/stop-motion/street-signal/acelerado/aeropuerto_08.jpg"
+          ],
+          "personas": 1037,
+          "etiquetas": [
+            {
+              "id": 2,
+              "desde": 0.15,
+              "hasta": 1.95,
+              "perfil": "Mulher · 25 a 34 · confortável de viagem",
+              "prenda": "Jaqueta preta · jeans",
+              "calzado": "Tênis branco",
+              "marca": "Nike",
+              "extra": "Mochila · travesseiro de viagem",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 3,
+              "desde": 2.0,
+              "hasta": 3.2,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Moletom cinza · jeans",
+              "calzado": "Tênis preto",
+              "marca": "",
+              "extra": "Mochila · mala de rodinhas",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 51,
+              "desde": 3.4,
+              "hasta": 5.0,
+              "perfil": "Mulher · 25 a 34 · confortável de viagem",
+              "prenda": "Moletom cinza · calça preta",
+              "calzado": "Tênis branco",
+              "marca": "",
+              "extra": "Mochila · mala de rodinhas",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 96,
+              "desde": 5.1,
+              "hasta": 6.3,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Camiseta cinza · calça preta",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "Mochila · celular na mão",
+              "nse": "C+",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 93,
+              "desde": 6.5,
+              "hasta": 8.6,
+              "perfil": "Mulher · 35 a 44 · confortável de viagem",
+              "prenda": "Jaqueta verde-oliva · calça de moletom bege",
+              "calzado": "Tênis branco",
+              "marca": "New Balance",
+              "extra": "Mochila",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 134,
+              "desde": 8.8,
+              "hasta": 10.3,
+              "perfil": "Homem · 25 a 34 · casual",
+              "prenda": "Camiseta verde-escura · calça preta",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "Mochila · celular na mão",
+              "nse": "C+",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 155,
+              "desde": 10.5,
+              "hasta": 12.6,
+              "perfil": "Homem · 35 a 44 · confortável de viagem",
+              "prenda": "Camiseta verde · calça de moletom preta",
+              "calzado": "Tênis preto",
+              "marca": "On",
+              "extra": "Mochila · celular na mão",
+              "nse": "A/B",
+              "ocupacion": ""
+            },
+            {
+              "id": 143,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Homem · 25 a 34 · confortável de viagem",
+              "prenda": "Camiseta cinza-esverdeada · calça preta",
+              "calzado": "Tênis branco",
+              "marca": "Nike",
+              "extra": "Mala de rodinhas",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 129,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Mulher · 25 a 34 · casual",
+              "prenda": "Moletom preto · jeans",
+              "calzado": "Tênis branco",
+              "marca": "Adidas",
+              "extra": "Mochila · celular na mão",
+              "nse": "C+",
+              "ocupacion": ""
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              17
+            ],
+            [
+              "New Balance",
+              12
+            ],
+            [
+              "Adidas",
+              11
+            ],
+            [
+              "On",
+              9
+            ],
+            [
+              "Outras legíveis",
+              22
+            ],
+            [
+              "Não legível",
+              29
+            ]
+          ],
+          "perfiles": [
+            [
+              "Mulher 25 a 34 · C+",
+              "calça de moletom + moletom + tênis",
+              31
+            ],
+            [
+              "Homem 35 a 44 · A/B",
+              "moletom + calça de moletom + tênis",
+              26
+            ],
+            [
+              "Homem 45 a 54 · A/B",
+              "terno + sapato social",
+              14
+            ]
+          ],
+          "accesorios": [
+            [
+              "Mala de rodinhas",
+              62
+            ],
+            [
+              "Mochila",
+              48
+            ],
+            [
+              "Travesseiro de viagem",
+              9
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              34
+            ],
+            [
+              "C+",
+              47
+            ],
+            [
+              "C",
+              16
+            ],
+            [
+              "C- e D+",
+              3
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Escritório",
+              21
+            ],
+            [
+              "Tripulação",
+              4
+            ],
+            [
+              "Não identificável",
+              75
+            ]
+          ]
+        },
+        {
+          "id": "oficina",
+          "nombre": "Escritório",
+          "lugar": "Região de escritórios corporativos",
+          "hora": "Terça-feira 8:40",
+          "video": "/stop-motion/street-signal/oficina.mp4",
+          "poster": "/stop-motion/street-signal/oficina.jpg",
+          "pistas": "/stop-motion/street-signal/oficina.json",
+          "acelerado": [
+            "/stop-motion/street-signal/acelerado/oficina_01.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_02.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_03.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_04.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_05.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_06.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_07.jpg",
+            "/stop-motion/street-signal/acelerado/oficina_08.jpg"
+          ],
+          "personas": 1284,
+          "etiquetas": [
+            {
+              "id": 3,
+              "desde": 0.15,
+              "hasta": 1.6,
+              "perfil": "Homem · 25 a 34 · esporte fino",
+              "prenda": "Camisa azul-clara · calça cinza-escura",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "Mochila · celular na mão",
+              "nse": "C+",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 6,
+              "desde": 1.7,
+              "hasta": 3.2,
+              "perfil": "Mulher · 25 a 34 · esporte fino",
+              "prenda": "Blazer bege · calça preta",
+              "calzado": "Tênis branco",
+              "marca": "On",
+              "extra": "Bolsa no ombro · copo de café",
+              "nse": "C+",
+              "ocupacion": "Funcionária de escritório"
+            },
+            {
+              "id": 27,
+              "desde": 3.4,
+              "hasta": 5.3,
+              "perfil": "Mulher · 25 a 34 · esporte fino",
+              "prenda": "Suéter branco · calça preta",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 108,
+              "desde": 5.8,
+              "hasta": 7.6,
+              "perfil": "Homem · 35 a 44 · formal",
+              "prenda": "Terno preto",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "",
+              "nse": "A/B",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 131,
+              "desde": 7.8,
+              "hasta": 9.6,
+              "perfil": "Homem · 25 a 34 · formal",
+              "prenda": "Terno azul-marinho",
+              "calzado": "Tênis branco",
+              "marca": "Adidas",
+              "extra": "",
+              "nse": "A/B",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 139,
+              "desde": 9.7,
+              "hasta": 11.2,
+              "perfil": "Homem · 25 a 34 · esporte fino",
+              "prenda": "Blazer azul · calça azul",
+              "calzado": "Tênis branco",
+              "marca": "New Balance",
+              "extra": "Mochila",
+              "nse": "C+",
+              "ocupacion": "Funcionário de escritório"
+            },
+            {
+              "id": 128,
+              "desde": 11.3,
+              "hasta": 12.5,
+              "perfil": "Homem · 25 a 34 · esporte fino",
+              "prenda": "Camisa branca · calça preta",
+              "calzado": "Sapato marrom",
+              "marca": "",
+              "extra": "",
+              "nse": "C+",
+              "ocupacion": ""
+            },
+            {
+              "id": 1,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Mulher · 25 a 34 · formal",
+              "prenda": "Blazer preto · calça preta",
+              "calzado": "Bota curta preta",
+              "marca": "",
+              "extra": "Bolsa tote · celular na mão",
+              "nse": "A/B",
+              "ocupacion": "Funcionária de escritório"
+            },
+            {
+              "id": 48,
+              "desde": 99,
+              "hasta": 99,
+              "perfil": "Homem · 35 a 44 · formal",
+              "prenda": "Terno azul-marinho · camisa branca",
+              "calzado": "Sapato preto",
+              "marca": "",
+              "extra": "Sacola de papel",
+              "nse": "A/B",
+              "ocupacion": "Funcionário de escritório"
+            }
+          ],
+          "marcas": [
+            [
+              "Nike",
+              12
+            ],
+            [
+              "Adidas",
+              8
+            ],
+            [
+              "New Balance",
+              6
+            ],
+            [
+              "On",
+              5
+            ],
+            [
+              "Outras legíveis",
+              23
+            ],
+            [
+              "Não legível",
+              46
+            ]
+          ],
+          "perfiles": [
+            [
+              "Homem 35 a 44 · A/B",
+              "terno + sapato social",
+              38
+            ],
+            [
+              "Mulher 25 a 34 · C+",
+              "blazer + calça larga + bota curta",
+              31
+            ],
+            [
+              "Homem 25 a 34 · C+",
+              "camisa + calça + tênis",
+              27
+            ]
+          ],
+          "accesorios": [
+            [
+              "Celular na mão",
+              41
+            ],
+            [
+              "Fones sem fio",
+              36
+            ],
+            [
+              "Mochila",
+              29
+            ]
+          ],
+          "velocidad": 1.6,
+          "nse": [
+            [
+              "A/B",
+              31
+            ],
+            [
+              "C+",
+              52
+            ],
+            [
+              "C",
+              14
+            ],
+            [
+              "C- e D+",
+              3
+            ]
+          ],
+          "ocupaciones": [
+            [
+              "Escritório",
+              63
+            ],
+            [
+              "Segurança",
+              3
+            ],
+            [
+              "Não identificável",
+              34
+            ]
+          ]
+        }
+      ],
+      "aparente": "Aparente",
+      "perfil_k": "Perfil aparente",
+      "nse_k": "NSE",
+      "ocup_k": "Ocupação"
+    }
   }
 }

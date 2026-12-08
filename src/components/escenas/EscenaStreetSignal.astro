@@ -231,7 +231,7 @@ const { contenido: e } = Astro.props;
     // el clip a su velocidad (12.8 s a 1.6x = 8 s); el scroll recorre POR_TOMA pantallas por toma.
     var T_ACEL = 3.4, T_FIN = 2.2, FPS = 12, POR_TOMA = 2.4;
 
-    function fmt(n) { return Math.round(n).toLocaleString('es-MX'); }
+    function fmt(n) { return Math.round(n).toLocaleString(document.documentElement.lang || 'es-MX'); }
     function mmss(s) { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
     function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
     function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
@@ -269,8 +269,9 @@ const { contenido: e } = Astro.props;
       tabs.forEach(function (x, i) { x.classList.toggle('on', i === oc); });
       monitores.forEach(function (x, i) { x.classList.toggle('on', i === oc); });
       elMarcas.innerHTML = ''; barras = [];
-      o.marcas.forEach(function (m) {
-        var f = el('div', 'ss-bar'), i = el('i', m[0] === 'No legible' ? 'g' : ''), v = el('em', '', '0%');
+      // La última barra es la de marca no legible y va en gris (igual que la última ocupación).
+      o.marcas.forEach(function (m, k, arr) {
+        var f = el('div', 'ss-bar'), i = el('i', k === arr.length - 1 ? 'g' : ''), v = el('em', '', '0%');
         f.appendChild(el('span', '', m[0])); var w = el('span'); w.appendChild(i); f.appendChild(w); f.appendChild(v);
         elMarcas.appendChild(f); barras.push({ i: i, v: v, max: m[1] });
       });

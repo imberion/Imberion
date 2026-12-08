@@ -351,56 +351,696 @@
     "__title": "Imberion — Training Signal",
     "familia_label": "Operator · act",
     "hero_eyebrow": "Training Signal · Operator family",
-    "hero_h1": "Sales force training built from the arguments that actually close.",
-    "hero_lead": "Training Signal runs in two modes. Product pitch: a SKU is scanned and the agent returns technical detail and value arguments. B2B negotiation: the seller rehearses against Account Twin, with objections, concessions and closes.",
+    "hero_h1": "New sales associates selling like the best ones before the catalog changes.",
+    "hero_lead": "Training Signal takes what the best sellers say to each objection and has new associates practice it by voice, from their phone, against simulated customers who behave like real ones. The associate's answers are processed to give feedback and are not kept as recordings. When the best seller leaves, the argument stays with the company.",
     "pieza": {
       "alt": "Training Signal panel: a salesperson scans a SKU and the agent replies with the value arguments and how to handle the price objection.",
       "pie": "Training Signal on the floor: the SKU is scanned and the agent returns the arguments that actually close, objection handled. A view of the product material, with an illustrative dialogue."
     },
-    "que_hace_h2": "Two modes on one base",
-    "que_hace_p": "The base is the value dialogues: how the best sellers open, argue, handle objections and close, captured and anonymized. Product arguments and negotiation rehearsals are built on top of that, and a loop measures which argument ended in a sale and reorders what gets taught.",
+    "que_hace_h2": "What it solves in the sales force",
+    "que_hace_p": "",
     "que_hace_items": [
-      "Product pitch: a SKU is scanned, technical detail and value arguments come back",
-      "B2B negotiation: rehearsal against Account Twin, with objections and closes",
-      "Value dialogues from the best sellers, captured and anonymized",
-      "A loop that measures which argument converts and reorders the material"
+      "A new associate sells with the proven argument from the first week, even when the assortment changes every four to six months",
+      "The everyday objections (it is expensive, it is cheaper online, I already have one) are practiced before a real customer says them, in store and in front of buyers at large accounts",
+      "Training material is ordered by the arguments that ended in a sale and is updated with every new product"
     ],
-    "valor_h2": "The catalog turns faster than the ramp",
-    "valor_p": "When assortment changes every four to six months, a new seller finishes learning it once it has already changed. Having the argument built per product shortens that ramp, and standardizing the best seller's argument raises the floor for everyone else instead of leaving it in each person's head.",
-    "sowhat": "It turns the best seller's argument into trainable material rather than knowledge that leaves with the person.",
+    "valor_h2": "",
+    "valor_p": "",
+    "sowhat": "",
     "industrias_h2": "Where it applies",
     "relacion_h2": "What it connects to",
     "relacion_p": "It feeds on the value dialogues Floor Signal captures, rehearses negotiation against Account Twin, and takes from Virtual Buyer Personas which attributes move each segment.",
-    "ctastrip_h2": "How long does a new seller take to argue the full catalog?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what is known today and which analysis closes the gap.",
-    "ctastrip_btn": "Book a Call"
+    "ctastrip_h2": "How long does a new associate take to pitch the full catalog?",
+    "ctastrip_p": "A conversation to review how long a new associate takes today and what a pilot in a few stores would look like.",
+    "ctastrip_btn": "Book a Call",
+    "demo": {
+      "eyebrow": "Demo",
+      "titulo": "A practice round with a simulated customer, in three turns",
+      "intro": "Pick a product and answer the customer. At the end, see whether they bought and what the best associate said at each turn.",
+      "producto_label": "Product",
+      "app": {
+        "producto": "Training Signal",
+        "sku_label": "SKU",
+        "estado": "Sales floor"
+      },
+      "productos": [
+        {
+          "nombre": "55-inch TV",
+          "detalle": "4K · 120 Hz",
+          "sku": "TV-5508",
+          "precio": "MX$11,499"
+        },
+        {
+          "nombre": "Running shoes",
+          "detalle": "Foam cushioning",
+          "sku": "TN-2041",
+          "precio": "MX$2,899"
+        },
+        {
+          "nombre": "High-power blender",
+          "detalle": "1,500 W · 2 L jar",
+          "sku": "LC-1500",
+          "precio": "MX$3,299"
+        }
+      ],
+      "practica": {
+        "perfil_label": "Simulated customer",
+        "quien_cliente": "Simulated customer",
+        "quien_asesor": "Associate",
+        "voz_label": "Voice mode",
+        "voz_nota": "The simulated customer speaks. In the product, the associate answers out loud; in this demo, the associate picks one of three answers.",
+        "turno_label": "Turn",
+        "de": "of",
+        "pregunta": "What does the associate answer?",
+        "nota_buena": "Like the best associate",
+        "nota_mala": "Feedback",
+        "mejor_label": "The best associate said",
+        "btn_seguir": "Next turn",
+        "btn_resultado": "See how it ended",
+        "btn_otra": "Practice again",
+        "resultado_label": "How it ended",
+        "resultados": {
+          "compra": "Bought",
+          "duda": "Asked for time to think it over",
+          "se_va": "Left without buying"
+        },
+        "marcador": "{n} of {t} answers like the best associate's",
+        "clientes": [
+          {
+            "perfil": "Couple furnishing the living room",
+            "rasgos": [
+              "They decide together",
+              "They watch soccer and their son plays on a console",
+              "The size of a single payment weighs on them"
+            ],
+            "turnos": [
+              {
+                "cliente": "We want a big TV, but this one costs more than the one next to it.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "This one is 4K at 120 Hz, with HDR and local dimming.",
+                    "reaccion": "I don't know what that means.",
+                    "nota": "Recites the spec sheet without translating it into what the customer will see at home.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "The one next to it is good too; take that one if you like.",
+                    "reaccion": "OK… so what is the difference, then?",
+                    "nota": "Gives up the MX$2,500 difference without asking a single question.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "What do you watch most in the living room: movies, sports or video games?",
+                    "reaccion": "Soccer, mostly. And our son plays on a console.",
+                    "nota": "Asks about use. Soccer and console gaming are exactly what sets the 120 Hz TV apart.",
+                    "buena": true
+                  }
+                ]
+              },
+              {
+                "cliente": "And can you really tell the difference?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "Let's put the same match on both. Watch the ball when it moves fast: this one leaves no trail, and on a console the game runs at 120 frames.",
+                    "reaccion": "It does look cleaner. Come look at this.",
+                    "nota": "Shows the difference in the store, with the use the customer just mentioned.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "Yes, it's quite noticeable, believe me.",
+                    "reaccion": "They look the same to me.",
+                    "nota": "Asks to be believed instead of showing it.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "It depends on how good your eyesight is.",
+                    "reaccion": "Then it's not worth it.",
+                    "nota": "Takes value away from the product being sold.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "We'll think about it. It's a lot of money all at once.",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "Of course, I'll be here.",
+                    "reaccion": "Thanks, that's very kind.",
+                    "nota": "Lets the sale go without addressing the real objection, which is the size of a single payment.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "The promotion ends today.",
+                    "reaccion": "You always say that.",
+                    "nota": "Adds urgency the customer does not believe and loses the trust already built.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "With 12 interest-free monthly payments it's about MX$960 a month, around MX$210 more than the other one. Shall I put it on hold while you talk it over?",
+                    "reaccion": "Seen month by month, that changes things.",
+                    "nota": "Solves the amount, which is the real objection, and proposes a concrete next step.",
+                    "buena": true
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "We'll take it. Can you deliver it on Saturday?",
+              "duda": "Put it on hold for us, we'll be back this afternoon.",
+              "se_va": "Thanks, we'll check another store."
+            }
+          },
+          {
+            "perfil": "Weekend runner",
+            "rasgos": [
+              "Compares prices on her phone while she talks",
+              "Decides alone, in the same visit",
+              "Cares more about her knee pain than about the brand"
+            ],
+            "turnos": [
+              {
+                "cliente": "I'm just looking. These are expensive, aren't they?",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "They're among our best sellers. What size do you wear?",
+                    "reaccion": "A 25… but they do seem expensive to me.",
+                    "nota": "Goes straight to the size without knowing what she wants them for, and the price goes unanswered.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "How many times a week do you run, and how far?",
+                    "reaccion": "About 5 kilometers, three times a week. My current ones started making my knee hurt.",
+                    "nota": "Asks about use before talking price. The knee detail is what will close the sale.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "They're from the brand's top line; you pay for quality.",
+                    "reaccion": "Every store says that.",
+                    "nota": "Defends the price with a general claim the customer cannot check.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "Online I saw these same ones for about 400 pesos less.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "Let me see if the manager will match it.",
+                    "reaccion": "If you match it, yes. If not, I'll order them online.",
+                    "nota": "Matches without confirming it is the same model and teaches the customer to ask for a discount on every visit.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Online they often sell knockoffs.",
+                    "reaccion": "The online store is the brand's official one.",
+                    "nota": "Discredits the channel with something that is false in this case. Loses credibility for the rest of the sale.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Could be. Here we measure your stride on the treadmill and you leave with the right size; with the knee pain you mention, it's worth trying them first.",
+                    "reaccion": "I didn't know you measured stride. How long does that take?",
+                    "nota": "Uses what the customer said in the previous turn and puts value on what only the store can solve.",
+                    "buena": true
+                  }
+                ]
+              },
+              {
+                "cliente": "And what if they don't last?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "At 15 kilometers a week they last about 700, almost a year. That's about 20 pesos per run.",
+                    "reaccion": "Put that way, they're not so expensive.",
+                    "nota": "Turns the price into cost per run with the customer's own numbers.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "All running shoes last more or less the same.",
+                    "reaccion": "Then I don't see the point of paying more.",
+                    "nota": "Puts the product on par with the cheap ones just when the customer is looking for a reason to pay more.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "If you like, I can show you some cheaper ones.",
+                    "reaccion": "But do those have the same cushioning?",
+                    "nota": "Steps down a product when the customer already had a reason to buy the right one.",
+                    "buena": false
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "OK. Measure my stride and I'll take them.",
+              "duda": "Let me think about it and I'll come back on Saturday.",
+              "se_va": "Thanks, I'll just order them online."
+            }
+          },
+          {
+            "perfil": "Replacement purchase",
+            "rasgos": [
+              "Their blender broke this week",
+              "Cooks every day for the family",
+              "Wants to spend as little as possible"
+            ],
+            "turnos": [
+              {
+                "cliente": "My blender broke and I want something simple. This one looks very expensive.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "What happened to the old one, and what do you make most often?",
+                    "reaccion": "The motor burned out with the ice smoothies. I make them every morning.",
+                    "nota": "Asks why the old one failed. The answer says what the new one has to solve.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "We have one for MX$899 in the aisle across.",
+                    "reaccion": "And does that one handle ice?",
+                    "nota": "Sends the customer to a product like the one that already failed, without knowing why it failed.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "This one has 1,500 watts.",
+                    "reaccion": "And what does that mean?",
+                    "nota": "Gives a number the customer cannot read.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "I already have a food processor at home. I'm not sure I need this much blender.",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "A food processor doesn't work for smoothies.",
+                    "reaccion": "Well, I've made them and they come out fine.",
+                    "nota": "Contradicts the customer on something they have already tried.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "With 1,500 watts the ice gets crushed without straining the motor, which is what burned out the old one. And the 2-liter jar is enough for the whole family at once.",
+                    "reaccion": "That's true. With the other one I had to do it in two batches.",
+                    "nota": "Translates the power into the problem the customer described in the previous turn.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "If you like, take the simple one.",
+                    "reaccion": "Well… but does it handle ice or not?",
+                    "nota": "Drops the argument while the customer had not decided yet.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "And how long will it last me?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "Many years; it's a very good brand.",
+                    "reaccion": "That's what the other one said.",
+                    "nota": "Promises with a general claim, the same one that already failed the customer.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "If it breaks, we have technical service here.",
+                    "reaccion": "I don't want to keep taking it in for service.",
+                    "nota": "Brings up the breakdown, which is exactly what the customer wants to avoid.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "The motor has a seven-year warranty. A MX$899 one that lasts a year and a half means almost five of them in seven years: about MX$4,200.",
+                    "reaccion": "Put that way, this one works out cheaper.",
+                    "nota": "Compares the cost over time with the problem the customer already went through.",
+                    "buena": true
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "I'll take it. Can you wrap it for me?",
+              "duda": "I'll think about it, thanks.",
+              "se_va": "I'd rather buy the simple one at another store."
+            }
+          }
+        ],
+        "escuchar": "Listen",
+        "detener": "Stop",
+        "repaso_label": "What the best associate said where the answer missed"
+      },
+      "simulacion": "Illustrative example with synthetic customers."
+    }
   },
   "pt": {
     "__title": "Imberion — Training Signal",
     "familia_label": "Operator · agir",
     "hero_eyebrow": "Training Signal · Família Operator",
-    "hero_h1": "Capacitação da força de vendas construída com os argumentos que de fato fecham.",
-    "hero_lead": "Training Signal opera em dois modos. Pitch de produto: escaneia-se um SKU e o agente entrega detalhe técnico e argumentos de valor. Negociação B2B: o vendedor ensaia contra o Account Twin, com objeções, concessões e fechamentos.",
+    "hero_h1": "Vendedores novos vendendo como os melhores antes que o catálogo mude.",
+    "hero_lead": "O Training Signal pega o que os melhores vendedores dizem diante de cada objeção e coloca os novos para praticar por voz, no celular, contra clientes simulados que se comportam como clientes reais. As respostas do vendedor são processadas para dar retorno e não ficam gravadas. Quando o melhor vendedor sai, o argumento fica na empresa.",
     "pieza": {
       "alt": "Painel do Training Signal: um vendedor escaneia um SKU e o agente responde com os argumentos de valor e como lidar com a objeção de preço.",
       "pie": "Training Signal no piso: escaneia-se o SKU e o agente entrega os argumentos que de fato fecham, com a objeção resolvida. Vista do material do produto, com um diálogo ilustrativo."
     },
-    "que_hace_h2": "Dois modos sobre a mesma base",
-    "que_hace_p": "A base são os diálogos de valor: como os melhores vendedores abrem, argumentam, tratam objeções e fecham, capturados e anonimizados. Sobre isso são construídos os argumentos por produto e os ensaios de negociação, e um loop mede qual argumento terminou em venda e reordena o que se ensina.",
+    "que_hace_h2": "O que resolve na força de vendas",
+    "que_hace_p": "",
     "que_hace_items": [
-      "Pitch de produto: escaneia-se o SKU e chegam detalhe técnico e argumentos de valor",
-      "Negociação B2B: ensaio contra o Account Twin, com objeções e fechamentos",
-      "Diálogos de valor dos melhores vendedores, capturados e anonimizados",
-      "Loop que mede qual argumento converte e reordena o material"
+      "O vendedor novo vende com o argumento comprovado desde a primeira semana, mesmo que o sortimento mude a cada quatro a seis meses",
+      "As objeções de todo dia (está caro, na internet está mais barato, já tenho um) são praticadas antes que um cliente real as diga, na loja e diante de compradores de grandes contas",
+      "O material de treinamento é ordenado pelos argumentos que terminaram em venda e se atualiza a cada produto novo"
     ],
-    "valor_h2": "O catálogo gira mais rápido que a rampa",
-    "valor_p": "Quando o sortimento muda a cada quatro a seis meses, o vendedor novo termina de aprendê-lo quando ele já mudou. Ter o argumento construído por produto encurta essa rampa, e padronizar o do melhor vendedor eleva o piso dos demais em vez de deixá-lo na cabeça de cada um.",
-    "sowhat": "Transforma o argumento do melhor vendedor em material treinável, em vez de conhecimento que vai embora com a pessoa.",
+    "valor_h2": "",
+    "valor_p": "",
+    "sowhat": "",
     "industrias_h2": "Onde se aplica",
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Alimenta-se dos diálogos de valor que o Floor Signal captura, ensaia negociação contra o Account Twin e toma do Virtual Buyer Personas quais atributos movem cada segmento.",
     "ctastrip_h2": "Quanto tempo um vendedor novo leva para argumentar o catálogo inteiro?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
-    "ctastrip_btn": "Agendar chamada"
+    "ctastrip_p": "Uma conversa para revisar quanto tempo um vendedor novo leva hoje e como seria um piloto em poucas lojas.",
+    "ctastrip_btn": "Agendar chamada",
+    "demo": {
+      "eyebrow": "Demo",
+      "titulo": "Uma prática com cliente simulado, em três turnos",
+      "intro": "Escolhe-se um produto e responde-se ao cliente. No final, vê-se se ele comprou e o que o melhor vendedor disse em cada turno.",
+      "producto_label": "Produto",
+      "app": {
+        "producto": "Training Signal",
+        "sku_label": "SKU",
+        "estado": "Piso de venda"
+      },
+      "productos": [
+        {
+          "nombre": "TV de 55 polegadas",
+          "detalle": "4K · 120 Hz",
+          "sku": "TV-5508",
+          "precio": "MX$11.499"
+        },
+        {
+          "nombre": "Tênis de corrida",
+          "detalle": "Amortecimento de espuma",
+          "sku": "TN-2041",
+          "precio": "MX$2.899"
+        },
+        {
+          "nombre": "Liquidificador de alta potência",
+          "detalle": "1.500 W · copo de 2 L",
+          "sku": "LC-1500",
+          "precio": "MX$3.299"
+        }
+      ],
+      "practica": {
+        "perfil_label": "Cliente simulado",
+        "quien_cliente": "Cliente simulado",
+        "quien_asesor": "Vendedor",
+        "voz_label": "Modo voz",
+        "voz_nota": "O cliente simulado fala. No produto, o vendedor responde em voz alta; nesta demo, escolhe entre três respostas.",
+        "turno_label": "Turno",
+        "de": "de",
+        "pregunta": "O que o vendedor responde?",
+        "nota_buena": "Como o melhor vendedor",
+        "nota_mala": "Retorno",
+        "mejor_label": "O melhor vendedor disse",
+        "btn_seguir": "Próximo turno",
+        "btn_resultado": "Ver como terminou",
+        "btn_otra": "Praticar de novo",
+        "resultado_label": "Como terminou",
+        "resultados": {
+          "compra": "Comprou",
+          "duda": "Pediu tempo para pensar",
+          "se_va": "Foi embora sem comprar"
+        },
+        "marcador": "{n} de {t} respostas como as do melhor vendedor",
+        "clientes": [
+          {
+            "perfil": "Casal equipando a sala",
+            "rasgos": [
+              "Decidem os dois juntos",
+              "Assistem futebol e o filho joga no console",
+              "O valor de um pagamento único pesa para eles"
+            ],
+            "turnos": [
+              {
+                "cliente": "Queremos uma TV grande, mas esta está mais cara que a do lado.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "Esta é 4K a 120 Hz, com HDR e escurecimento local.",
+                    "reaccion": "Não sei o que é isso.",
+                    "nota": "Recita a ficha técnica sem traduzi-la para o que o cliente vai ver em casa.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "A do lado também é boa; se quiserem, levem aquela.",
+                    "reaccion": "Ok… e então qual é a diferença?",
+                    "nota": "Abre mão da diferença de MX$2.500 sem ter perguntado nada.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "O que vocês mais assistem na sala: filmes, esportes ou videogame?",
+                    "reaccion": "Futebol, principalmente. E nosso filho joga no console.",
+                    "nota": "Pergunta pelo uso. Futebol e console são justamente o que diferencia a TV de 120 Hz.",
+                    "buena": true
+                  }
+                ]
+              },
+              {
+                "cliente": "E dá mesmo para notar a diferença?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "Vamos colocar o mesmo jogo nas duas. Reparem na bola quando vai rápido: nesta não deixa rastro, e no console o jogo roda a 120 quadros.",
+                    "reaccion": "Sim, fica mais nítido. Vem ver isto.",
+                    "nota": "Mostra a diferença na loja, com o uso que o cliente acabou de dizer.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "Sim, dá para notar bastante, podem acreditar.",
+                    "reaccion": "Pois eu vejo as duas iguais.",
+                    "nota": "Pede que acreditem nele em vez de mostrar.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Depende de quão boa é a visão de vocês.",
+                    "reaccion": "Então não vale a pena.",
+                    "nota": "Tira valor do produto que está vendendo.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "Vamos pensar. É muito dinheiro de uma vez.",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "Claro, espero vocês aqui.",
+                    "reaccion": "Obrigado, muito gentil.",
+                    "nota": "Deixa a venda ir sem atender a objeção real, que é o valor de um pagamento único.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "A promoção termina hoje.",
+                    "reaccion": "Sempre dizem isso.",
+                    "nota": "Cria uma urgência em que o cliente não acredita e perde a confiança que já tinha.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Em 12 parcelas sem juros fica em cerca de MX$960 por mês, uns MX$210 a mais que a outra. Querem que eu a reserve enquanto conversam?",
+                    "reaccion": "Visto por mês, muda.",
+                    "nota": "Resolve o valor, que é a objeção real, e propõe um próximo passo concreto.",
+                    "buena": true
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "Vamos levar. Vocês podem entregar no sábado?",
+              "duda": "Reserve para nós, voltamos à tarde.",
+              "se_va": "Obrigado, vamos ver em outra loja."
+            }
+          },
+          {
+            "perfil": "Corredora de fim de semana",
+            "rasgos": [
+              "Compara preços no celular enquanto conversa",
+              "Decide sozinha, na mesma visita",
+              "Se importa mais com a dor no joelho do que com a marca"
+            ],
+            "turnos": [
+              {
+                "cliente": "Só estou olhando. Estes estão caros, né?",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "São dos mais vendidos. Qual é o seu número?",
+                    "reaccion": "O 25… mas acho caros, sim.",
+                    "nota": "Vai direto ao tamanho sem saber para que ela quer o tênis, e o preço fica sem resposta.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Quantas vezes por semana a senhora corre, e qual distância?",
+                    "reaccion": "Uns 5 quilômetros, três vezes por semana. Com os que tenho, o joelho começou a doer.",
+                    "nota": "Pergunta pelo uso antes de falar de preço. A informação do joelho é a que vai fechar a venda.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "São da linha alta da marca; qualidade se paga.",
+                    "reaccion": "Isso dizem em todas as lojas.",
+                    "nota": "Defende o preço com uma afirmação genérica que o cliente não pode comprovar.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "Na internet vi estes mesmos uns 400 pesos mais baratos.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "Deixe-me ver se o gerente cobre o preço.",
+                    "reaccion": "Se cobrirem, sim. Se não, peço pela internet.",
+                    "nota": "Iguala sem confirmar que é o mesmo modelo e ensina o cliente a pedir desconto em cada visita.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Na internet muitas vezes vendem imitações.",
+                    "reaccion": "A loja on-line é a oficial da marca.",
+                    "nota": "Desqualifica o canal com algo que, neste caso, é falso. Perde credibilidade para o resto da venda.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Pode ser. Aqui medimos a pisada na esteira e a senhora sai com o tamanho certo; com a dor no joelho que comentou, vale provar antes.",
+                    "reaccion": "Não sabia que mediam a pisada. Quanto tempo leva?",
+                    "nota": "Usa a informação que o cliente deu no turno anterior e dá valor ao que só a loja resolve.",
+                    "buena": true
+                  }
+                ]
+              },
+              {
+                "cliente": "E se durarem pouco?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "Com 15 quilômetros por semana duram uns 700, quase um ano. Sai por uns 20 pesos por corrida.",
+                    "reaccion": "Visto assim, não está tão caro.",
+                    "nota": "Converte o preço em custo por corrida com os números do próprio cliente.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "Todos os tênis duram mais ou menos o mesmo.",
+                    "reaccion": "Então não vejo motivo para pagar mais.",
+                    "nota": "Iguala o produto aos baratos justamente quando o cliente procura um motivo para pagar mais.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Se quiser, mostro uns mais baratos.",
+                    "reaccion": "Mas esses têm o mesmo amortecimento?",
+                    "nota": "Desce de produto quando o cliente já tinha o motivo para comprar o certo.",
+                    "buena": false
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "Fechado. Meça minha pisada e eu levo.",
+              "duda": "Deixe-me pensar e volto no sábado.",
+              "se_va": "Obrigada, melhor pedir pela internet."
+            }
+          },
+          {
+            "perfil": "Compra de reposição",
+            "rasgos": [
+              "O liquidificador quebrou esta semana",
+              "Cozinha todos os dias para a família",
+              "Quer gastar o mínimo possível"
+            ],
+            "turnos": [
+              {
+                "cliente": "Meu liquidificador quebrou e quero algo simples. Este parece muito caro.",
+                "dur": "0:04",
+                "opciones": [
+                  {
+                    "texto": "O que aconteceu com o anterior, e o que prepara com mais frequência?",
+                    "reaccion": "O motor queimou com as vitaminas com gelo. Faço todas as manhãs.",
+                    "nota": "Pergunta por que o anterior falhou. A resposta diz o que o novo precisa resolver.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "Temos um de MX$899 no corredor da frente.",
+                    "reaccion": "E esse aguenta gelo?",
+                    "nota": "Manda o cliente para um produto parecido com o que já falhou, sem saber por que falhou.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Este tem 1.500 watts.",
+                    "reaccion": "E o que isso quer dizer?",
+                    "nota": "Dá um número que o cliente não sabe ler.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "Já tenho um processador em casa. Não sei se preciso de tanto liquidificador.",
+                "dur": "0:03",
+                "opciones": [
+                  {
+                    "texto": "O processador não serve para vitaminas.",
+                    "reaccion": "Pois eu já fiz e dá certo.",
+                    "nota": "Contradiz o cliente em algo que ele já testou.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Com 1.500 watts o gelo é triturado sem forçar o motor, que foi o que queimou o anterior. E o copo de 2 litros dá para a família toda de uma vez.",
+                    "reaccion": "Isso sim. Com o outro eu tinha que fazer em duas levas.",
+                    "nota": "Traduz a potência para o problema que o cliente contou no turno anterior.",
+                    "buena": true
+                  },
+                  {
+                    "texto": "Se quiser, leve o simples.",
+                    "reaccion": "Bom… mas aguenta gelo ou não?",
+                    "nota": "Abandona o argumento quando o cliente ainda não tinha decidido.",
+                    "buena": false
+                  }
+                ]
+              },
+              {
+                "cliente": "E quanto tempo vai durar?",
+                "dur": "0:02",
+                "opciones": [
+                  {
+                    "texto": "Muitos anos; é uma marca muito boa.",
+                    "reaccion": "O outro também dizia isso.",
+                    "nota": "Promete com uma afirmação genérica, igual à que já falhou para o cliente.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "Se quebrar, temos assistência técnica aqui.",
+                    "reaccion": "Não quero ficar levando para a assistência.",
+                    "nota": "Coloca na mesa a quebra, que é justamente o que o cliente quer evitar.",
+                    "buena": false
+                  },
+                  {
+                    "texto": "O motor tem sete anos de garantia. Um de MX$899 que dure um ano e meio, em sete anos são quase cinco: uns MX$4.200.",
+                    "reaccion": "Visto assim, este sai mais barato.",
+                    "nota": "Compara o custo no tempo com o problema que o cliente já viveu.",
+                    "buena": true
+                  }
+                ]
+              }
+            ],
+            "cierre": {
+              "compra": "Vou levar. Pode embrulhar?",
+              "duda": "Vou pensar, obrigado.",
+              "se_va": "Melhor levar o simples em outra loja."
+            }
+          }
+        ],
+        "escuchar": "Ouvir",
+        "detener": "Parar",
+        "repaso_label": "O que o melhor vendedor disse onde a resposta falhou"
+      },
+      "simulacion": "Exemplo ilustrativo com clientes sintéticos."
+    }
   }
 }

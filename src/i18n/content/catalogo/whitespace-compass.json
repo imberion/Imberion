@@ -44,7 +44,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It takes the market reading from Market Signal and hands its priorities to Pricing & Surtido and Canales & Tiendas.",
     "ctastrip_h2": "Where is the demand that nobody serves today?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what is known today and which analysis closes the gap.",
+    "ctastrip_p": "A conversation, no commitment. We review what is known today and which analysis closes the gap.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -68,7 +68,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Toma a leitura de mercado de Market Signal e entrega a prioridade a Pricing & Surtido e Canales & Tiendas.",
     "ctastrip_h2": "Onde está a demanda que hoje ninguém atende?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
     "ctastrip_btn": "Agendar chamada"
   }
 }
