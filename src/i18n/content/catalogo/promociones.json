@@ -36,7 +36,7 @@
         },
         {
           "titulo": "Venta por semana",
-          "texto": "Por producto y por tienda o canal. Un fabricante suma, si la tiene, la venta al consumidor de las cadenas o de un panel como Nielsen."
+          "texto": "Por producto y por tienda o canal. Un fabricante suma, si la tiene, la venta al consumidor de las cadenas o de un panel de consumo."
         },
         {
           "titulo": "Precio regular y promocional",
@@ -72,6 +72,41 @@
       "Classification of each promotion by value created",
       "Cleaned calendar and reallocation of investment"
     ],
+    "casos": {
+      "titulo": "What the team has moved in promotions",
+      "tag": "Track record",
+      "items": [
+        {
+          "cifra": "USD 3 M",
+          "unidad": "in incremental margin in one quarter",
+          "ctx": "Global confectionery · Mexico",
+          "p": "Every event on the calendar was ranked by its return. 36% of the spend was in mechanics that destroyed value and was moved to higher-yield events. Margin was measured against the plan that would have run without the change."
+        }
+      ],
+      "pie": "Projects led by team members at their previous companies. The results belong to those projects."
+    },
+    "datos": {
+      "h2": "What data the work uses",
+      "p": "The work uses the calendar and the sales the company already records, from the last 12 to 24 months. If that data lives in files across different areas, Imberion reconciles it.",
+      "items": [
+        {
+          "titulo": "Executed calendar",
+          "texto": "Every promotion or markdown campaign with its mechanic, dates, products and channel or chain."
+        },
+        {
+          "titulo": "Weekly sales",
+          "texto": "By product and by store or channel. A manufacturer adds, if available, the chains' sell-out or a consumer panel."
+        },
+        {
+          "titulo": "Regular and promotional price",
+          "texto": "The list price and the consumer price during each promotion."
+        },
+        {
+          "titulo": "Cost of each promotion",
+          "texto": "Discount, free product, point-of-sale material and, for a manufacturer, what was paid to the chain."
+        }
+      ]
+    },
     "valor_h2": "A cleaned-up calendar",
     "valor_p": "A mechanic that moves a lot of volume may be buying purchases that were going to happen anyway, and the sell-out report does not tell the difference. Once separated, investment leaves that mechanic and moves to the one that brings new demand.",
     "sowhat": "It says which promotion repeats, which one is cut, and how much budget the cut releases.",
@@ -79,7 +114,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "Its ex-ante reading leans on Scenario Engine, and its result is verified in Growth Bridge Analysis.",
     "ctastrip_h2": "How many promotions on the calendar buy volume that was coming anyway?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
+    "ctastrip_p": "A conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -96,6 +131,41 @@
       "Classificação de cada promoção pelo valor gerado",
       "Calendário depurado e realocação de investimento"
     ],
+    "casos": {
+      "titulo": "O que a equipe já moveu em promoções",
+      "tag": "Trajetória",
+      "items": [
+        {
+          "cifra": "USD 3 M",
+          "unidad": "de margem incremental em um trimestre",
+          "ctx": "Confeitaria global · México",
+          "p": "Cada evento do calendário foi classificado pelo seu retorno. 36% do gasto estava em mecânicas que destruíam valor e foi transferido para eventos de maior rendimento. A margem foi medida contra o plano que teria sido executado sem a mudança."
+        }
+      ],
+      "pie": "Projetos liderados por membros da equipe em suas empresas anteriores. Os resultados são desses projetos."
+    },
+    "datos": {
+      "h2": "Com que dados se trabalha",
+      "p": "Trabalha-se com o calendário e a venda que a empresa já registra, dos últimos 12 a 24 meses. Se esses dados vivem em arquivos de áreas diferentes, a Imberion os concilia.",
+      "items": [
+        {
+          "titulo": "Calendário executado",
+          "texto": "Cada promoção ou campanha de remarcação com sua mecânica, datas, produtos e canal ou rede."
+        },
+        {
+          "titulo": "Venda por semana",
+          "texto": "Por produto e por loja ou canal. Um fabricante soma, se tiver, a venda ao consumidor das redes ou de um painel de consumo."
+        },
+        {
+          "titulo": "Preço regular e promocional",
+          "texto": "O preço de lista e o preço ao consumidor durante cada promoção."
+        },
+        {
+          "titulo": "Custo de cada promoção",
+          "texto": "Desconto, produto bonificado, material de ponto de venda e, para um fabricante, o que foi pago à rede."
+        }
+      ]
+    },
     "valor_h2": "O calendário depurado",
     "valor_p": "Uma mecânica que move muito volume pode estar comprando compras que já iriam acontecer, e o relatório de sell-out não distingue isso. Depois de separado, o investimento sai dessa mecânica e entra na que traz demanda nova.",
     "sowhat": "Diz que promoção se repete, qual é cortada e quanto orçamento o corte libera.",
@@ -103,7 +173,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "A leitura prévia se apoia no Scenario Engine e o resultado é verificado em Growth Bridge Analysis.",
     "ctastrip_h2": "Quantas promoções do calendário compram volume que já viria?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

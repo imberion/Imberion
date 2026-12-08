@@ -44,7 +44,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It consumes the attribute-level detail from Value-Attribute Compass and hands the price position to Pricing & Surtido.",
     "ctastrip_h2": "Does today's price match the value the customer perceives?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what is known today and which analysis closes the gap.",
+    "ctastrip_p": "A conversation, no commitment. We review what is known today and which analysis closes the gap.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -68,7 +68,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Consome o detalhe por atributo de Value-Attribute Compass e entrega a posição de preço a Pricing & Surtido.",
     "ctastrip_h2": "O preço atual corresponde ao valor que o cliente percebe?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

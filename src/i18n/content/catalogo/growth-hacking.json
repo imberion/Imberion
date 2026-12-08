@@ -44,7 +44,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It is used to test plays from Pricing & Surtido and Promociones before taking them to the whole network.",
     "ctastrip_h2": "Which argument has been open for months without evidence?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review the current commercial operation and where it makes sense to start.",
+    "ctastrip_p": "A conversation, no commitment. We review the current commercial operation and where it makes sense to start.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -68,7 +68,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "É usado para testar jogadas de Pricing & Surtido e de Promociones antes de levá-las para toda a rede.",
     "ctastrip_h2": "Que discussão está aberta há meses sem evidência?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos a operação comercial atual e por onde convém começar.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos a operação comercial atual e por onde convém começar.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

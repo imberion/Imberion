@@ -78,6 +78,47 @@
       "Perfect store standard, measurable and auditable",
       "Omnichannel and e-commerce acceleration"
     ],
+    "casos": {
+      "titulo": "What the team has moved in channels and points of sale",
+      "tag": "Track record",
+      "items": [
+        {
+          "cifra": "−69%",
+          "unidad": "in overloaded routes, and USD 30 M a year in additional revenue identified",
+          "ctx": "Global bottler · Mexico",
+          "p": "Points of sale grouped by purchase frequency and contribution, specialized routes for each group, and the activity inside each point of sale redesigned with time measurement."
+        },
+        {
+          "cifra": "7%",
+          "unidad": "improvement in the cost to serve each customer",
+          "ctx": "Dairy and fresh foods · Mexico",
+          "p": "Coverage and service level defined by the profitability of each customer segment, without affecting the relationship with the chains."
+        }
+      ],
+      "pie": "Projects led by team members at their previous companies. The results belong to those projects."
+    },
+    "datos": {
+      "h2": "What data the work uses",
+      "p": "The work starts with what the company already has; nothing on this list is required to begin. Whatever is missing from the shelf, Imberion collects in store.",
+      "items": [
+        {
+          "titulo": "Sales by store and product",
+          "texto": "From the point of sale or the ERP, weekly, with at least 12 months of history. If sales come through distributors, the work is done by route or by zone."
+        },
+        {
+          "titulo": "Inventory by store",
+          "texto": "Stock and stockouts by product, to separate what did not sell from what was not there. If there is no store-level inventory, stockouts are estimated from days without sales and from store visits."
+        },
+        {
+          "titulo": "Space and planograms",
+          "texto": "Shelf meters, facings and layout by store or by format. If they do not exist, they are collected."
+        },
+        {
+          "titulo": "Online or chain sales",
+          "texto": "For a retailer, sales from its online store and from marketplaces. For a manufacturer, the sell-out that chains publish on their supplier portals."
+        }
+      ]
+    },
     "valor_h2": "Execution that does not depend on each manager's judgment",
     "valor_p": "A single assortment for the whole network leaves stockouts in the stores that do sell a product and overstock in those that do not. Grouping by demand and auditing the standard takes execution out of each store manager's discretion.",
     "sowhat": "It says what goes into each store and how it is verified that it got there.",
@@ -85,7 +126,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "It takes priorities from Whitespace Compass and, on the physical floor, the traffic reading from Floor Signal.",
     "ctastrip_h2": "How close is the plan to what is actually on the shelf?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
+    "ctastrip_p": "A conversation, no commitment. We review how this lever is decided today and where margin is being left behind.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -102,6 +143,47 @@
       "Padrão de loja perfeita, mensurável e auditável",
       "Aceleração de omnicanal e comércio eletrônico"
     ],
+    "casos": {
+      "titulo": "O que a equipe já moveu em canais e pontos de venda",
+      "tag": "Trajetória",
+      "items": [
+        {
+          "cifra": "−69%",
+          "unidad": "de rotas sobrecarregadas e USD 30 M por ano de receita adicional identificada",
+          "ctx": "Engarrafadora global · México",
+          "p": "Pontos de venda agrupados por frequência de compra e contribuição, rotas especializadas por grupo e a atividade dentro de cada ponto de venda redesenhada com medição de tempos."
+        },
+        {
+          "cifra": "7%",
+          "unidad": "de melhora no custo de atender cada cliente",
+          "ctx": "Laticínios e frescos · México",
+          "p": "Cobertura e nível de serviço definidos pela rentabilidade de cada segmento de clientes, sem afetar a relação com as redes."
+        }
+      ],
+      "pie": "Projetos liderados por membros da equipe em suas empresas anteriores. Os resultados são desses projetos."
+    },
+    "datos": {
+      "h2": "Com que dados se trabalha",
+      "p": "Começa-se com o que a empresa já tem; nenhum dado desta lista é requisito para começar. O que faltar da gôndola, a Imberion levanta na loja.",
+      "items": [
+        {
+          "titulo": "Venda por loja e produto",
+          "texto": "Do ponto de venda ou do ERP, por semana, com pelo menos 12 meses de histórico. Se a venda chega por distribuidor, trabalha-se por rota ou por região."
+        },
+        {
+          "titulo": "Estoque por loja",
+          "texto": "Estoque e rupturas por produto, para separar o que não vendeu do que não havia. Se não há estoque por loja, as rupturas são estimadas com os dias sem venda e com visitas à loja."
+        },
+        {
+          "titulo": "Espaço e planogramas",
+          "texto": "Metros de gôndola, frentes e disposição por loja ou por formato. Se não existem, são levantados."
+        },
+        {
+          "titulo": "Venda on-line ou nas redes",
+          "texto": "Para um varejista, a venda da sua loja on-line e de marketplaces. Para um fabricante, a venda ao consumidor que as redes publicam em seus portais de fornecedores."
+        }
+      ]
+    },
     "valor_h2": "Execução que não depende do critério de cada gerente",
     "valor_p": "Um sortimento único para toda a rede gera ruptura nas lojas que vendem o produto e excesso de estoque nas que não vendem. Ao agrupar por demanda e auditar o padrão, a execução deixa de depender do critério de cada gerente de loja.",
     "sowhat": "Diz o que entra em cada loja e como se verifica que entrou.",
@@ -109,7 +191,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "Toma a prioridade de Whitespace Compass e, no piso físico, a leitura de tráfego de Floor Signal.",
     "ctastrip_h2": "O quanto o plano se parece com o que está na gôndola?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos como essa alavanca é decidida hoje e onde há margem sendo deixada para trás.",
     "ctastrip_btn": "Agendar chamada"
   }
 }

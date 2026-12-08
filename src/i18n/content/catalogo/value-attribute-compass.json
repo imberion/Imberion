@@ -44,7 +44,7 @@
     "relacion_h2": "What it connects to",
     "relacion_p": "Its output feeds Pricing & Surtido and is aggregated into an index inside Price Value Compass.",
     "ctastrip_h2": "Which attribute does the customer actually pay more for?",
-    "ctastrip_p": "A 30-minute conversation, no commitment. We review what is known today and which analysis closes the gap.",
+    "ctastrip_p": "A conversation, no commitment. We review what is known today and which analysis closes the gap.",
     "ctastrip_btn": "Book a Call"
   },
   "pt": {
@@ -68,7 +68,7 @@
     "relacion_h2": "Com o que se conecta",
     "relacion_p": "A saída alimenta Pricing & Surtido e é agregada em um índice dentro de Price Value Compass.",
     "ctastrip_h2": "Por qual atributo o cliente paga mais hoje?",
-    "ctastrip_p": "Uma conversa de 30 minutos, sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
+    "ctastrip_p": "Uma conversa sem compromisso. Revisamos o que se sabe hoje e que análise fecha a lacuna.",
     "ctastrip_btn": "Agendar chamada"
   }
 }
