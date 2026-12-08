@@ -1,8 +1,8 @@
 // /llms.txt: índice en texto plano para agentes de IA (formato de llmstxt.org).
 //
 // No lleva copy propio: todo sale del contenido que ya rinde el sitio (título y
-// descripción de cada página y de cada ficha), así que no se desincroniza. Solo
-// lista lo publicado en español, el único locale indexado (LOCALES_PUBLICADOS).
+// descripción de cada página y de cada ficha), así que no se desincroniza. Lista
+// las páginas en español; el inglés y el portugués se encuentran por el hreflang de cada página.
 import type { APIRoute } from 'astro';
 import { meta, type Pagina } from '../lib/meta';
 import { HERRAMIENTAS, contenidoFicha, hrefFicha, nombreHerramienta } from '../lib/catalogo';
@@ -11,8 +11,7 @@ import { ruta } from '../lib/rutas';
 const plano = (t: string) => t.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 
 const PAGINAS: { pagina: Pagina; rutaEs: string }[] = [
-  { pagina: 'que-resolvemos', rutaEs: 'que-resolvemos' },
-  { pagina: 'como-funciona', rutaEs: 'como-funciona' },
+  { pagina: 'home', rutaEs: '' },
   { pagina: 'como-operamos', rutaEs: 'como-operamos' },
   { pagina: 'contacto', rutaEs: 'contacto' },
 ];

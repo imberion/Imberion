@@ -17,9 +17,11 @@ interface Props {
   locale: Locale;
   /** Segmento canónico en español de la página activa. '' es el home. */
   rutaEs?: string;
+  /** Página que solo existe en un idioma (las de noindex): sin selector de idioma. */
+  sinIdiomas?: boolean;
 }
 
-const { locale, rutaEs } = Astro.props;
+const { locale, rutaEs, sinIdiomas = false } = Astro.props;
 const c = comun[locale];
 
 // Industrias no tiene índice propio (CP11c): la puerta de las nueve es la
@@ -27,12 +29,10 @@ const c = comun[locale];
 // individuales /industrias/<slug>/ siguen existiendo y siguen marcando el
 // enlace como activo, porque el lector está dentro de esa familia.
 const enlaces = [
-  // /que-resolvemos/ se retiró en español (Rodrigo, 2026-10-17): sus preguntas viven en
-  // "Para quién" del home. EN y PT conservan la página hasta traducir el home v3.
-  { seg: 'que-resolvemos', texto: c.nav_que_resolvemos, href: locale === 'es' ? `${ruta(locale, '')}#who` : ruta(locale, 'que-resolvemos') },
-  // /como-funciona/ se retiró en español (Rodrigo, 2026-10-17): repetía la apertura
-  // del home. EN y PT la conservan hasta traducir el home v3.
-  ...(locale === 'es' ? [] : [{ seg: 'como-funciona', texto: c.nav_como_funciona, href: ruta(locale, 'como-funciona') }]),
+  // /que-resolvemos/ se retiró (español el 2026-10-17, inglés y portugués el 2026-12-08 con el
+  // home v3 traducido): sus preguntas viven en "Para quién" del home. /como-funciona/ también se
+  // retiró porque repetía la apertura del home. Las dos redirigen en vercel.json.
+  { seg: 'que-resolvemos', texto: c.nav_que_resolvemos, href: `${ruta(locale, '')}#who` },
   { seg: 'como-operamos', texto: c.nav_como_operamos, href: ruta(locale, 'como-operamos') },
   { seg: 'industrias', texto: c.nav_industrias, href: `${ruta(locale, '')}#sectors` },
   { seg: 'catalogo', texto: c.nav_catalogo, href: ruta(locale, 'catalogo') },
@@ -63,7 +63,7 @@ const enlaces = [
       }
     </div>
     <div class="nav-right">
-      {LOCALES_PUBLICADOS.length > 1 && <LangSwitch locale={locale} rutaEs={rutaEs} />}
+      {LOCALES_PUBLICADOS.length > 1 && !sinIdiomas && <LangSwitch locale={locale} rutaEs={rutaEs} />}
       <a
         href={ZCAL_30MIN}
         class="btn btn-primary"
@@ -109,7 +109,7 @@ const enlaces = [
       }
     </div>
     <div class="nav-panel-pie">
-      {LOCALES_PUBLICADOS.length > 1 && <LangSwitch locale={locale} rutaEs={rutaEs} />}
+      {LOCALES_PUBLICADOS.length > 1 && !sinIdiomas && <LangSwitch locale={locale} rutaEs={rutaEs} />}
       <a href={ZCAL_30MIN} class="btn btn-primary" target="_blank" rel="noopener">
         {c.nav_cta}
       </a>

@@ -116,6 +116,10 @@ const { c, agendar, como } = Astro.props;
   function r(a, b) { return a + Math.random() * (b - a); }
   function ri(a, b) { return Math.floor(r(a, b + 1)); }
   function pad(n, k) { n = String(n); while (n.length < k) n = '0' + n; return n; }
+  // Meses y miles en el idioma de la página (el ruido es decorativo, pero se lee).
+  var LANG = document.documentElement.lang || 'es-MX';
+  var MESES = { en: ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'], pt: ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'] }[LANG.slice(0, 2)]
+    || ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
   function token() {
     var t = Math.random();
     if (t < 0.18) return '$' + ri(12, 980) + '.' + pad(ri(0, 99), 2);
@@ -124,9 +128,9 @@ const { c, agendar, como } = Astro.props;
     if (t < 0.52) return pad(ri(6, 21), 2) + ':' + pad(ri(0, 59), 2);
     if (t < 0.60) return 'PZ ' + ri(1, 480);
     if (t < 0.67) return '#' + ri(10000, 99999);
-    if (t < 0.74) return ri(1, 31) + '/' + ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][ri(0, 11)];
+    if (t < 0.74) return ri(1, 31) + '/' + MESES[ri(0, 11)];
     if (t < 0.80) return 'T' + pad(ri(1, 640), 3);
-    if (t < 0.86) return ri(100, 99999).toLocaleString('es-MX');
+    if (t < 0.86) return ri(100, 99999).toLocaleString(LANG);
     if (t < 0.92) return 'R' + ri(1, 48) + '·V' + ri(1, 30);
     return fuentes.length ? fuentes[ri(0, fuentes.length - 1)] : 'POS';
   }

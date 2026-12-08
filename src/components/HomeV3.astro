@@ -1,5 +1,5 @@
 ---
-// Home v3 (prototipo, solo español). Reescritura completa del home sobre la
+// Home v3, en los tres idiomas (inglés y portugués desde el 2026-12-08). Reescritura completa del home sobre la
 // misma marca: Cormorant y DM Sans, navy, papel frío y petróleo escaso. DM Mono
 // para la capa de datos (cifras, folios, etiquetas de sección).
 //
@@ -32,10 +32,10 @@ import '../styles/home-v3.css';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const c = (v3 as any).es;
+const c = (v3 as any)[locale] ?? (v3 as any).es;
 const ficha = (slug: string) => ruta(locale, `catalogo/${slug}`);
 const nombreHerramienta: Record<string, string> = Object.fromEntries(
-  (catalogo as any).herramientas.map((h: any) => [h.slug, h.nombre]),
+  (catalogo as any).herramientas.map((h: any) => [h.slug, h[`nombre_${locale}`] || h.nombre]),
 );
 const n2 = (i: number) => String(i + 1).padStart(2, '0');
 const globFotos = import.meta.glob<ImageMetadata>('../assets/home/*.jpg', { import: 'default', eager: true });
@@ -188,7 +188,7 @@ const fotos: Record<string, ImageMetadata> = Object.fromEntries(
             <p class="con-n mono">Modo {String.fromCharCode(65 + i)}</p>
             <h3 class="con-t">{m.t}</h3>
             <p class="con-p">{m.p}</p>
-            <p class="con-recibe-l mono">El cliente recibe</p>
+            <p class="con-recibe-l mono">{c.con_recibe_l}</p>
             <ul class="con-recibe">
               {m.recibe.map((r: string) => <li>{r}</li>)}
             </ul>
