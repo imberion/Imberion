@@ -444,6 +444,903 @@
       }
     ],
     "tec_pie": "Casos en los que se ha aplicado la tecnología de Floor Signal, de forma parcial o total.",
-    "ind_catalogo": "Ver las 26 herramientas"
+    "ind_catalogo": "Ver las 26 herramientas",
+    "con_recibe_l": "El cliente recibe"
+  },
+  "en": {
+    "ap_marca": "Revenue Growth Management · Latin America",
+    "ap_h1": "We help companies grow profitably and sustainably.",
+    "ap_lead": "We bring together the data from the commercial operation and collect the data nobody records: conversations with customers, what happens in the store and market prices. With that we build price, promotion, portfolio, channel and commercial execution decisions for each customer profile, and we stay with the team until they are executed and measured. We work with manufacturers, distributors and retailers in Latin America.",
+    "ap_btn1": "Book a call",
+    "ap_btn2": "What we solve",
+    "ap_recorrido": [
+      "Data",
+      "Decision",
+      "Value"
+    ],
+    "ap_pasos": [
+      {
+        "num": "01",
+        "etiqueta": "Data",
+        "h": "Part of the information already exists. The rest is collected.",
+        "p": "Every interaction with a customer leaves information behind: what they were looking for, what objection they raised, what discount they asked for and why they left. Almost none of it reaches a system.",
+        "grupos": [
+          [
+            "What is already there",
+            "Sales, price lists and discounts from the ERP, CRM, quotes, WhatsApp orders and the loyalty program."
+          ],
+          [
+            "What gets collected",
+            "What is lost today: what each customer asked for and objected to in a call, a chat or a visit; who walks into the store and leaves without buying; at what price and with what pitch the product is sold in the market. Imberion installs and runs the capture with voice and WhatsApp agents, in-store cameras and recordings of salespeople, with their consent."
+          ]
+        ]
+      },
+      {
+        "num": "02",
+        "etiqueta": "Decision",
+        "h": "We organize it around a decision.",
+        "p": "With that information, three questions are answered for each customer profile, because the same price or the same promotion performs differently depending on who buys. The output is a decision with what is gained, what is at risk and how much.",
+        "grupos": [
+          [
+            "What it is worth",
+            "Price, elasticity and perceived value against the competition, by product and by channel."
+          ],
+          [
+            "Where the growth is",
+            "Portfolio gaps, customers with the most potential, promotions that pay off."
+          ],
+          [
+            "What happens if it moves",
+            "Simulated scenarios and tests against AI agents trained on the profile of each type of customer, before committing budget."
+          ]
+        ]
+      },
+      {
+        "num": "03",
+        "etiqueta": "Value",
+        "h": "And we stay with it until it shows in the results.",
+        "p": "The decision goes down to the price list, the shelf, the sales rep's route and the sales script. We are with the team while it is executed, we measure against the baseline, and the next decision starts from what happened."
+      }
+    ],
+    "ap_decision": {
+      "titulo": "Price list, wholesale channel",
+      "filas": [
+        [
+          "Scope",
+          "42 high-turnover SKUs"
+        ],
+        [
+          "Region",
+          "Bajío and Western Mexico"
+        ],
+        [
+          "Move",
+          "+3.5% over list price"
+        ],
+        [
+          "Estimated effect",
+          "−1.1% vol. · +2.4 pts margin"
+        ],
+        [
+          "Valid",
+          "Nov 1 – Jan 31"
+        ]
+      ],
+      "pie": "Illustrative example with synthetic data.",
+      "firma": [
+        "Approved by",
+        "Commercial leadership"
+      ]
+    },
+    "ap_nodos": [
+      [
+        "Pricing",
+        "Loads the 42 SKUs into the ERP price list"
+      ],
+      [
+        "Merchandising",
+        "Checks price and display in store"
+      ],
+      [
+        "Sales reps",
+        "Visit the points of sale in order of opportunity"
+      ],
+      [
+        "Sales team",
+        "Rehearses the pitch by SKU and by objection"
+      ],
+      [
+        "Commercial leadership and Imberion",
+        "Measure the result against the baseline"
+      ]
+    ],
+    "ap_fuentes": [
+      "POS",
+      "ERP",
+      "CRM",
+      "WhatsApp",
+      "e-commerce",
+      "loyalty",
+      "call",
+      "quote",
+      "visit",
+      "shelf",
+      "competition",
+      "orders",
+      "price lists",
+      "objection",
+      "didn't find it",
+      "was looking for",
+      "discount",
+      "walked out",
+      "returns",
+      "contract",
+      "route",
+      "renewal",
+      "voice agent",
+      "camera",
+      "path",
+      "transcript",
+      "floor price",
+      "traffic"
+    ],
+    "ia_num": "03",
+    "ia_label": "Artificial intelligence",
+    "ia_h2": "We orchestrate AI models, and a person signs off on every decision.",
+    "ia_lead": "AI makes it possible to review thousands of conversations, prices and tickets that nobody could read by hand. No price or discount goes outside the business limits (minimum margin, discount cap, terms agreed with each customer), and a person reviews every recommendation before it reaches the customer or the operation.",
+    "ia_cols": [
+      "What the AI does",
+      "What a person decides"
+    ],
+    "ia_filas": [
+      [
+        "Transcribes and classifies sales conversations recorded in store.",
+        "Which argument goes into the sales script."
+      ],
+      [
+        "Reads competitor prices and presence, online and on the shelf.",
+        "The price positioning rule."
+      ],
+      [
+        "Simulates volume, revenue and margin for each price scenario.",
+        "Which scenario is applied and for how long."
+      ],
+      [
+        "Handles orders and questions on WhatsApp with the customer's catalog and terms.",
+        "The terms, the exceptions and when it hands off to a human."
+      ],
+      [
+        "Detects customers whose purchase frequency dropped.",
+        "Who gets a visit and with what offer."
+      ]
+    ],
+    "tray_num": "02",
+    "tray_label": "Track record",
+    "tray_h2": "What the team has moved in sales and margin at companies in the region.",
+    "tray_lead": "Three projects the team led before founding Imberion, one per type of company and without client names. In total, more than 40 in 14 countries.",
+    "tray_casos": [
+      {
+        "cifra": "USD 3 M",
+        "unidad": "in incremental margin in one quarter",
+        "ctx": "Global confectionery · Mexico",
+        "palanca": "Promotion",
+        "p": "Fourth-quarter promotional plan with a model that ranked each event by its return, on market and company data. 36% of the spend was in mechanics that destroyed value and was moved to higher-yield events. Margin was measured against the plan that would have run without the change."
+      },
+      {
+        "cifra": "17.5% → 27.3%",
+        "unidad": "EBITDA margin between 2015 and 2018, on revenue of USD 1,060 M",
+        "ctx": "Telecommunications operator · Costa Rica",
+        "palanca": "Customer and channel",
+        "p": "Commercial reset after the market opened: segmentation, value proposition, churn management and margin governance, with responsibility for the P&L for 18 months."
+      },
+      {
+        "cifra": "+2 pts",
+        "unidad": "of EBITDA in the business case",
+        "ctx": "Building materials · six countries in Central America and the Caribbean",
+        "palanca": "Commercial policy",
+        "p": "Commercial policy for distributors: terms earned through performance and higher prices on the products each customer profile values most. The team supported the negotiations with each distributor until it accepted the policy, and a loyalty program was designed for that same network."
+      }
+    ],
+    "tray_pie": "Projects led by team members at their previous companies. The results belong to those projects.",
+    "con_num": "04",
+    "con_label": "What is contracted",
+    "con_h2": "Two ways to contract, depending on who will operate the decisions.",
+    "con_modos": [
+      {
+        "t": "Imberion operates",
+        "p": "Imberion runs the models, the analysis and, when needed, the channel operation: order handling on WhatsApp or sales force training. Imberion runs the models, so the client's team does not have to learn a new system.",
+        "recibe": [
+          "Decisions ready for the commercial meeting",
+          "Results measured against the baseline",
+          "Recurring service, with no system to manage"
+        ],
+        "conviene": "A fit when the team has no pricing analysts or needs results before building the function."
+      },
+      {
+        "t": "The client's team operates",
+        "p": "Imberion installs the capability inside the company: a calendar of decision meetings, dashboards, price and discount rules, variable compensation and governance. At the end, the internal team decides with the same method.",
+        "recibe": [
+          "Rules and dashboards installed in its systems",
+          "A team trained to run the decision meetings with the same method",
+          "A project with an end date"
+        ],
+        "conviene": "A fit when the company wants the capability to live in its own team."
+      }
+    ],
+    "con_catalogo": "Tools and methodologies in the catalog",
+    "ind_num": "05",
+    "ind_label": "Who it is for",
+    "ind_h2": "Four types of company, with many SKUs, channels, customers or points of sale.",
+    "ind_items": [
+      {
+        "slug": "retail",
+        "t": "Retail",
+        "sub": "Supermarkets, specialty and brand stores, pharmacies",
+        "p": "The store knows how much it sold, but not who came in, what they were looking for or why they left without buying.",
+        "foto": "ind-retail",
+        "alt": "Section of shelf with three unbranded products, price labels and a label gun.",
+        "mueve": [
+          "Traffic",
+          "Conversion",
+          "Average ticket",
+          "Attachment rate",
+          "Margin per square meter"
+        ],
+        "preguntas": [
+          {
+            "q": "Why do people walk into the store and leave without buying?",
+            "h": "floor-signal"
+          },
+          {
+            "q": "How do I get the whole floor selling with the best associate's pitch?",
+            "h": "training-signal"
+          },
+          {
+            "q": "What assortment and shelf space does each group of stores need?",
+            "h": "canales-y-tiendas"
+          },
+          {
+            "q": "Which customers buy most often and which ones stopped coming?",
+            "h": "clientes-y-lealtad"
+          },
+          {
+            "q": "Fashion and footwear: what brands and styles is my audience wearing on the street, and what should I buy?",
+            "h": "street-signal"
+          },
+          {
+            "q": "How do I build a service culture that makes customers want to come back?",
+            "metodo": "Memorable Service methodology"
+          }
+        ]
+      },
+      {
+        "slug": "cpg",
+        "t": "Consumer goods",
+        "sub": "Fast-moving consumer goods (food, beverages, personal care) and durables (electronics and appliances)",
+        "p": "Sell-in is fully visible. Sell-out, the shelf and what is lost in channel discounts are not.",
+        "foto": "ind-consumo",
+        "alt": "Printed promotional calendar with marked weeks, next to an unbranded bottle and box.",
+        "mueve": [
+          "Net price",
+          "Margin by channel",
+          "Return on trade investment",
+          "Sell-out"
+        ],
+        "preguntas": [
+          {
+            "q": "How much of the list price do I lose in channel discounts?",
+            "h": "politica-comercial"
+          },
+          {
+            "q": "Which promotion will bring new sales, before launching it?",
+            "h": "promociones"
+          },
+          {
+            "q": "At what price is my product sold at each point of sale, against the suggested price?",
+            "h": "market-signal"
+          },
+          {
+            "q": "In which chains and stores does my product run out of stock?",
+            "h": "canales-y-tiendas"
+          },
+          {
+            "q": "Which routes to traditional stores and wholesale leave margin after cost to serve?",
+            "h": "commercial-y-operating-model"
+          },
+          {
+            "q": "How much margin do I gain and how much volume do I risk with the year's commercial plan, before approving it?",
+            "h": "scenario-engine"
+          },
+          {
+            "q": "Which concept or packaging would buyers choose, before producing it?",
+            "h": "virtual-buyer-personas"
+          }
+        ]
+      },
+      {
+        "slug": "b2b",
+        "t": "Industrial B2B",
+        "sub": "Manufacturers and distributors selling to businesses",
+        "p": "Prices are negotiated customer by customer and discounts are granted with nothing in return.",
+        "foto": "ind-b2b",
+        "alt": "Printed quote with discounts marked in pencil, a calculator, a bearing and a screw.",
+        "mueve": [
+          "Effective price",
+          "Contribution margin",
+          "Discount leakage",
+          "Account retention"
+        ],
+        "preguntas": [
+          {
+            "q": "Which discounts do I give without getting anything in return?",
+            "h": "politica-comercial"
+          },
+          {
+            "q": "What moved my margin this year: price, mix or volume?",
+            "h": "growth-bridge-analysis"
+          },
+          {
+            "q": "How do I go into the negotiation with a key account without giving up margin?",
+            "h": "account-twin"
+          },
+          {
+            "q": "Who handles WhatsApp and phone orders after hours?",
+            "h": "concierge"
+          },
+          {
+            "q": "How do I pay commissions that reward selling with margin?",
+            "h": "habilitadores"
+          }
+        ]
+      },
+      {
+        "slug": "servicios-b2c",
+        "t": "Services",
+        "sub": "Telecommunications, financial services, consumer services",
+        "p": "Churn is discovered once the customer has already left, and renewal is managed late.",
+        "foto": "ind-servicios",
+        "alt": "Printed service contract next to a mobile phone and a blank card.",
+        "mueve": [
+          "Retention",
+          "Customer lifetime value",
+          "Cross-selling and plan upgrades",
+          "Acquisition cost"
+        ],
+        "preguntas": [
+          {
+            "q": "Which customer is going to leave, and what offer keeps them?",
+            "h": "clientes-y-lealtad"
+          },
+          {
+            "q": "Which promotions bring measured new sales?",
+            "h": "promociones"
+          },
+          {
+            "q": "Who serves and sells around the clock by voice and WhatsApp?",
+            "h": "concierge"
+          },
+          {
+            "q": "How do I get account executives to close with the arguments that work?",
+            "h": "training-signal"
+          },
+          {
+            "q": "How much margin do I gain and how much volume do I risk if I approve this plan?",
+            "h": "scenario-engine"
+          },
+          {
+            "q": "How do I build a service culture that makes customers want to come back?",
+            "metodo": "Memorable Service methodology"
+          },
+          {
+            "q": "How do I fill idle capacity with time-of-day pricing?",
+            "metodo": "Custom project"
+          }
+        ]
+      }
+    ],
+    "chk_num": "06",
+    "chk_label": "The first step",
+    "chk_h2": "Imberion Checkup: two weeks to know which initiative goes first.",
+    "chk_p": "The leadership team answers a questionnaire on price, promotions, portfolio, commercial terms and go-to-market, and the company shares its sales, price, discount and customer data. Imberion's analytical models run on that data, and each lever is compared against best practices from different industries to place its maturity level and the gaps worth closing. That produces the opportunities, each with its business case. The quick version takes two weeks. The full version adds interviews with the team and a deeper analysis.",
+    "chk_entregables_label": "Deliverables",
+    "chk_entregables": [
+      "Maturity level by lever, against best practices from different industries",
+      "Findings with a quantified business case",
+      "Initiative matrix by impact and effort",
+      "Clear next steps and quick wins with immediate return"
+    ],
+    "chk_arranque": "The work starts with what exists: spreadsheets, systems that do not talk to each other and incomplete data are the starting point of most projects.",
+    "cta_btn1": "Book a call",
+    "cta_btn2": "See the Checkup",
+    "cta_mail": "hola@imberion.com",
+    "chk_cliente": "On the client side: an initial conversation, the leadership team's answers to the questionnaire and the requested data.",
+    "chk_film_alt": "Six findings cards settle into a 3-by-3 matrix on a navy board; the one with the highest impact and lowest effort ends up in petrol blue.",
+    "chk_eje_y": "Impact",
+    "chk_eje_x": "Effort",
+    "chk_pasos": [
+      "The leadership team answers the questionnaire.",
+      "Answers and data become findings, each with its business case.",
+      "Each finding is placed in the matrix by impact and effort.",
+      "The one with the highest impact and lowest effort is the first initiative."
+    ],
+    "ind_ver": "See the industry",
+    "con_lead": "In both modes, a person reviews what the models propose, checks it against what they know of the business and answers for each recommendation before it reaches the commercial meeting. That person can be from Imberion or from the client's team, and it is possible to start with Imberion operating and hand the operation over to the team when it is ready.",
+    "ind_mueve_label": "Metrics we move",
+    "ind_preg_label": "Some questions we answer",
+    "chk_llamada": "In the first call, a commercial maturity model is run with the team, the problem that costs the company the most is reviewed along with what data exists, and the decision is made whether to start with the Checkup or with a scoped pilot.",
+    "ap_problemas": "Stores that do not convert, promotions that do not pay off, discounts with nothing in return and customers who leave without warning.",
+    "tec_titulo": "Results of the in-store technology",
+    "tec_tag": "Not exhaustive",
+    "tec_casos": [
+      {
+        "cifra": "+7%",
+        "unidad": "in average ticket and 250% return in three months",
+        "ctx": "Consumer electronics retailer · 92 stores",
+        "p": "Visitor profile and behavior measured continuously; pilot in five stores and rollout to the full network."
+      },
+      {
+        "cifra": "+12%",
+        "unidad": "in sales at pilot stores and 290% return",
+        "ctx": "Beauty retail chain · 230 stores",
+        "p": "Audience analytics with content targeted by visitor profile across the whole network."
+      },
+      {
+        "cifra": "+10%",
+        "unidad": "more leads a month, with no extra staff",
+        "ctx": "Global personal care brand · supermarkets in Mexico City",
+        "p": "Hourly traffic at a demo island, cross-referenced with the promoter's coverage; no video and no personal data."
+      }
+    ],
+    "tec_pie": "Cases in which Floor Signal's technology has been applied, partly or fully.",
+    "ind_catalogo": "See all 26 tools",
+    "con_recibe_l": "The client receives"
+  },
+  "pt": {
+    "ap_marca": "Revenue Growth Management · América Latina",
+    "ap_h1": "Ajudamos as empresas a crescer de forma rentável e sustentável.",
+    "ap_lead": "Reunimos os dados da operação comercial e levantamos os que ninguém registra: as conversas com clientes, o que acontece na loja e os preços do mercado. Com isso montamos decisões de preço, promoção, portfólio, canal e execução comercial para cada perfil de cliente, e acompanhamos a equipe até que sejam executadas e medidas. Trabalhamos com fabricantes, distribuidores e varejistas na América Latina.",
+    "ap_btn1": "Agendar chamada",
+    "ap_btn2": "O que resolvemos",
+    "ap_recorrido": [
+      "Dados",
+      "Decisão",
+      "Valor"
+    ],
+    "ap_pasos": [
+      {
+        "num": "01",
+        "etiqueta": "Dados",
+        "h": "Uma parte da informação já existe. A outra é levantada.",
+        "p": "Cada interação com um cliente deixa informação: o que buscava, que objeção fez, que desconto pediu e por que foi embora. Quase nada disso chega a um sistema.",
+        "grupos": [
+          [
+            "O que já existe",
+            "Vendas, listas de preços e descontos do ERP, CRM, cotações, pedidos por WhatsApp e programa de fidelidade."
+          ],
+          [
+            "O que se levanta",
+            "O que hoje se perde: o que cada cliente pediu e objetou em uma ligação, um chat ou uma visita; quem entra na loja e sai sem comprar; a que preço e com que argumento se vende no mercado. A Imberion instala e opera a captura com agentes de voz e WhatsApp, câmeras na loja e gravações dos vendedores, com o consentimento deles."
+          ]
+        ]
+      },
+      {
+        "num": "02",
+        "etiqueta": "Decisão",
+        "h": "Nós a organizamos em torno de uma decisão.",
+        "p": "Com essa informação, respondem-se três perguntas para cada perfil de cliente, porque o mesmo preço ou a mesma promoção rendem diferente conforme quem compra. O que sai é uma decisão com o que se ganha, o que se arrisca e quanto.",
+        "grupos": [
+          [
+            "Quanto vale",
+            "Preço, elasticidade e valor percebido frente à concorrência, por produto e por canal."
+          ],
+          [
+            "Onde está o crescimento",
+            "Lacunas do portfólio, clientes com mais potencial, promoções que rendem."
+          ],
+          [
+            "O que acontece se mudar",
+            "Cenários simulados e testes contra agentes de IA treinados com o perfil de cada tipo de cliente, antes de comprometer orçamento."
+          ]
+        ]
+      },
+      {
+        "num": "03",
+        "etiqueta": "Valor",
+        "h": "E a acompanhamos até que apareça no resultado.",
+        "p": "A decisão desce para a lista de preços, a gôndola, a rota do vendedor e o roteiro de venda. Ficamos com a equipe enquanto se executa, medimos contra a linha de base, e a próxima decisão parte do que aconteceu."
+      }
+    ],
+    "ap_decision": {
+      "titulo": "Lista de preços, canal atacado",
+      "filas": [
+        [
+          "Escopo",
+          "42 SKU de alto giro"
+        ],
+        [
+          "Região",
+          "Bajío e Ocidente do México"
+        ],
+        [
+          "Movimento",
+          "+3,5% sobre o preço de lista"
+        ],
+        [
+          "Efeito estimado",
+          "−1,1% vol. · +2,4 pts margem"
+        ],
+        [
+          "Vigência",
+          "1 nov – 31 jan"
+        ]
+      ],
+      "pie": "Exemplo ilustrativo com dados sintéticos.",
+      "firma": [
+        "Autoriza",
+        "Diretoria comercial"
+      ]
+    },
+    "ap_nodos": [
+      [
+        "Pricing",
+        "Sobe os 42 SKU para a lista do ERP"
+      ],
+      [
+        "Promotoria",
+        "Verifica preço e exposição na loja"
+      ],
+      [
+        "Vendedores externos",
+        "Visitam os pontos em ordem de oportunidade"
+      ],
+      [
+        "Equipe de vendas",
+        "Ensaia o argumento por SKU e por objeção"
+      ],
+      [
+        "Diretoria comercial e Imberion",
+        "Medem o resultado contra a linha de base"
+      ]
+    ],
+    "ap_fuentes": [
+      "POS",
+      "ERP",
+      "CRM",
+      "WhatsApp",
+      "e-commerce",
+      "fidelidade",
+      "ligação",
+      "cotação",
+      "visita",
+      "gôndola",
+      "concorrência",
+      "pedidos",
+      "listas de preço",
+      "objeção",
+      "não encontrou",
+      "buscava",
+      "desconto",
+      "foi embora",
+      "devoluções",
+      "contrato",
+      "rota",
+      "renovação",
+      "agente de voz",
+      "câmera",
+      "percurso",
+      "transcrição",
+      "preço no piso",
+      "tráfego"
+    ],
+    "ia_num": "03",
+    "ia_label": "Inteligência artificial",
+    "ia_h2": "Orquestramos modelos de IA, e cada decisão é assinada por uma pessoa.",
+    "ia_lead": "A IA permite revisar milhares de conversas, preços e tickets que ninguém consegue ler à mão. Nenhum preço ou desconto sai dos limites do negócio (margem mínima, limite de desconto, condições pactuadas com cada cliente), e cada recomendação é revisada por uma pessoa antes de chegar ao cliente ou à operação.",
+    "ia_cols": [
+      "O que a IA faz",
+      "O que uma pessoa decide"
+    ],
+    "ia_filas": [
+      [
+        "Transcreve e classifica as conversas de venda gravadas na loja.",
+        "Que argumento entra no roteiro de venda."
+      ],
+      [
+        "Lê preços e presença da concorrência, on-line e na gôndola.",
+        "A regra de posicionamento de preço."
+      ],
+      [
+        "Simula volume, receita e margem de cada cenário de preço.",
+        "Que cenário se aplica e por quanto tempo."
+      ],
+      [
+        "Atende pedidos e dúvidas por WhatsApp com o catálogo e as condições do cliente.",
+        "As condições, as exceções e quando passa para um humano."
+      ],
+      [
+        "Detecta os clientes que reduziram a frequência de compra.",
+        "Quem é visitado e com que oferta."
+      ]
+    ],
+    "tray_num": "02",
+    "tray_label": "Trajetória",
+    "tray_h2": "O que a equipe já moveu em vendas e margem em empresas da região.",
+    "tray_lead": "Três projetos que a equipe dirigiu antes de fundar a Imberion, um por tipo de empresa e sem nome de cliente. No total, são mais de 40 em 14 países.",
+    "tray_casos": [
+      {
+        "cifra": "USD 3 M",
+        "unidad": "de margem incremental em um trimestre",
+        "ctx": "Confeitaria global · México",
+        "palanca": "Promoção",
+        "p": "Plano promocional do quarto trimestre com um modelo que classificou cada evento pelo seu retorno, sobre dados de mercado e da empresa. 36% do gasto estava em mecânicas que destruíam valor e foi transferido para eventos de maior rendimento. A margem foi medida contra o plano que teria sido executado sem a mudança."
+      },
+      {
+        "cifra": "17,5% → 27,3%",
+        "unidad": "de margem EBITDA entre 2015 e 2018, com receita de USD 1.060 M",
+        "ctx": "Operadora de telecomunicações · Costa Rica",
+        "palanca": "Cliente e canal",
+        "p": "Reset comercial depois da abertura do mercado: segmentação, proposta de valor, gestão de cancelamentos e governança da margem, com a direção do resultado (P&L) durante 18 meses."
+      },
+      {
+        "cifra": "+2 pts",
+        "unidad": "de EBITDA no caso de negócio",
+        "ctx": "Materiais de construção · seis países da América Central e do Caribe",
+        "palanca": "Política comercial",
+        "p": "Política comercial para distribuidores: condições conquistadas por desempenho e preços mais altos nos produtos que cada perfil de cliente mais valoriza. A equipe acompanhou as negociações com cada distribuidor até que aceitasse a política, e foi desenhado um programa de fidelidade para essa mesma rede."
+      }
+    ],
+    "tray_pie": "Projetos liderados por membros da equipe em suas empresas anteriores. Os resultados são desses projetos.",
+    "con_num": "04",
+    "con_label": "O que se contrata",
+    "con_h2": "Duas formas de contratar, conforme quem vai operar as decisões.",
+    "con_modos": [
+      {
+        "t": "A Imberion opera",
+        "p": "A Imberion roda os modelos, a análise e, quando necessário, a operação de canal: atendimento de pedidos por WhatsApp ou treinamento da força de vendas. Os modelos são rodados pela Imberion, então a equipe do cliente não precisa aprender um sistema novo.",
+        "recibe": [
+          "Decisões prontas para a reunião comercial",
+          "Resultado medido contra a linha de base",
+          "Serviço recorrente, sem sistema para administrar"
+        ],
+        "conviene": "Convém quando a equipe não tem analistas de pricing ou precisa de resultados antes de construir a área."
+      },
+      {
+        "t": "A equipe do cliente opera",
+        "p": "A Imberion instala a capacidade dentro da empresa: calendário de reuniões de decisão, painéis, regras de preço e desconto, remuneração variável e governança. Ao final, a equipe interna decide com o mesmo método.",
+        "recibe": [
+          "Regras e painéis instalados nos seus sistemas",
+          "Equipe treinada para conduzir as reuniões de decisão com o mesmo método",
+          "Projeto com data de encerramento"
+        ],
+        "conviene": "Convém quando a empresa quer que a capacidade fique na sua própria equipe."
+      }
+    ],
+    "con_catalogo": "Ferramentas e metodologias no catálogo",
+    "ind_num": "05",
+    "ind_label": "Para quem",
+    "ind_h2": "Quatro tipos de empresa, com muitos SKU, canais, clientes ou pontos de venda.",
+    "ind_items": [
+      {
+        "slug": "retail",
+        "t": "Varejo",
+        "sub": "Autosserviço, lojas especializadas e de marca, farmácias",
+        "p": "A loja sabe quanto vendeu, mas não quem entrou, o que buscava nem por que saiu sem comprar.",
+        "foto": "ind-retail",
+        "alt": "Trecho de gôndola com três produtos sem marca, etiquetas de preço e uma etiquetadora.",
+        "mueve": [
+          "Tráfego",
+          "Conversão",
+          "Ticket médio",
+          "Attachment rate",
+          "Margem por metro quadrado"
+        ],
+        "preguntas": [
+          {
+            "q": "Por que as pessoas entram na loja e saem sem comprar?",
+            "h": "floor-signal"
+          },
+          {
+            "q": "Como faço todo o piso vender com o argumento do melhor vendedor?",
+            "h": "training-signal"
+          },
+          {
+            "q": "Que sortimento e que espaço na gôndola cada grupo de lojas precisa?",
+            "h": "canales-y-tiendas"
+          },
+          {
+            "q": "Quais clientes compram com mais frequência e quais deixaram de vir?",
+            "h": "clientes-y-lealtad"
+          },
+          {
+            "q": "Moda e calçados: que marcas e estilos meu público está usando na rua, e o que convém comprar?",
+            "h": "street-signal"
+          },
+          {
+            "q": "Como construo uma cultura de serviço que faça o cliente querer voltar?",
+            "metodo": "Metodologia Serviço Memorável"
+          }
+        ]
+      },
+      {
+        "slug": "cpg",
+        "t": "Bens de consumo",
+        "sub": "Consumo massivo (alimentos, bebidas, cuidados pessoais) e bens duráveis (eletrônicos e linha branca)",
+        "p": "O sell-in aparece completo. O sell-out, a gôndola e o que fica em descontos para o canal, não.",
+        "foto": "ind-consumo",
+        "alt": "Calendário promocional impresso com semanas marcadas, ao lado de uma garrafa e uma caixa sem marca.",
+        "mueve": [
+          "Preço líquido",
+          "Margem por canal",
+          "Retorno do investimento comercial",
+          "Sell-out"
+        ],
+        "preguntas": [
+          {
+            "q": "Quanto do preço de lista fica em descontos para o canal?",
+            "h": "politica-comercial"
+          },
+          {
+            "q": "Que promoção vai trazer venda nova, antes de lançá-la?",
+            "h": "promociones"
+          },
+          {
+            "q": "A que preço meu produto é vendido em cada ponto de venda, contra o preço sugerido?",
+            "h": "market-signal"
+          },
+          {
+            "q": "Em quais redes e lojas meu produto entra em ruptura?",
+            "h": "canales-y-tiendas"
+          },
+          {
+            "q": "Quais rotas para o varejo tradicional e o atacado deixam margem depois do custo de servir?",
+            "h": "commercial-y-operating-model"
+          },
+          {
+            "q": "Quanta margem ganho e quanto volume arrisco com o plano comercial do ano, antes de aprová-lo?",
+            "h": "scenario-engine"
+          },
+          {
+            "q": "Que conceito ou embalagem os compradores escolheriam, antes de produzi-lo?",
+            "h": "virtual-buyer-personas"
+          }
+        ]
+      },
+      {
+        "slug": "b2b",
+        "t": "B2B industrial",
+        "sub": "Fabricantes e distribuidores com venda para empresas",
+        "p": "Os preços são negociados cliente a cliente e os descontos são concedidos sem contrapartida.",
+        "foto": "ind-b2b",
+        "alt": "Cotação impressa com descontos marcados a lápis, calculadora, um rolamento e um parafuso.",
+        "mueve": [
+          "Preço efetivo",
+          "Margem de contribuição",
+          "Vazamento por descontos",
+          "Retenção de contas"
+        ],
+        "preguntas": [
+          {
+            "q": "Que descontos dou sem receber nada em troca?",
+            "h": "politica-comercial"
+          },
+          {
+            "q": "O que moveu minha margem este ano: preço, mix ou volume?",
+            "h": "growth-bridge-analysis"
+          },
+          {
+            "q": "Como chego à negociação com uma conta-chave sem ceder margem?",
+            "h": "account-twin"
+          },
+          {
+            "q": "Quem atende pedidos por WhatsApp e por telefone fora do horário?",
+            "h": "concierge"
+          },
+          {
+            "q": "Como pago comissões que premiem vender com margem?",
+            "h": "habilitadores"
+          }
+        ]
+      },
+      {
+        "slug": "servicios-b2c",
+        "t": "Serviços",
+        "sub": "Telecomunicações, serviços financeiros, serviços ao consumidor",
+        "p": "O cancelamento é descoberto quando o cliente já foi embora, e a renovação é gerida tarde.",
+        "foto": "ind-servicios",
+        "alt": "Contrato de serviço impresso ao lado de um celular e de um cartão em branco.",
+        "mueve": [
+          "Retenção",
+          "Valor do tempo de vida do cliente",
+          "Venda cruzada e troca de plano",
+          "Custo de aquisição"
+        ],
+        "preguntas": [
+          {
+            "q": "Que cliente vai embora, e que oferta o retém?",
+            "h": "clientes-y-lealtad"
+          },
+          {
+            "q": "Que promoções trazem venda nova medida?",
+            "h": "promociones"
+          },
+          {
+            "q": "Quem atende e vende a toda hora por voz e WhatsApp?",
+            "h": "concierge"
+          },
+          {
+            "q": "Como faço os executivos fecharem com os argumentos que funcionam?",
+            "h": "training-signal"
+          },
+          {
+            "q": "Quanta margem ganho e quanto volume arrisco se aprovar este plano?",
+            "h": "scenario-engine"
+          },
+          {
+            "q": "Como construo uma cultura de serviço que faça o cliente querer voltar?",
+            "metodo": "Metodologia Serviço Memorável"
+          },
+          {
+            "q": "Como preencho a capacidade ociosa com preços por horário?",
+            "metodo": "Projeto sob medida"
+          }
+        ]
+      }
+    ],
+    "chk_num": "06",
+    "chk_label": "O primeiro passo",
+    "chk_h2": "Imberion Checkup: duas semanas para saber qual iniciativa vem primeiro.",
+    "chk_p": "A equipe diretiva responde a um questionário sobre preço, promoções, portfólio, condições comerciais e go-to-market, e a empresa compartilha seus dados de vendas, preços, descontos e clientes. Sobre esses dados rodam os modelos analíticos da Imberion, e cada alavanca é contrastada com as melhores práticas de diferentes setores para situar o nível de maturidade e as lacunas que convém fechar. Daí saem as oportunidades, cada uma com seu caso de negócio. A versão rápida leva duas semanas. A versão completa soma entrevistas com a equipe e uma análise mais profunda.",
+    "chk_entregables_label": "Entregáveis",
+    "chk_entregables": [
+      "Nível de maturidade por alavanca, contra as melhores práticas de diferentes setores",
+      "Descobertas com caso de negócio quantificado",
+      "Matriz de iniciativas por impacto e esforço",
+      "Próximos passos claros e quick wins com retorno imediato"
+    ],
+    "chk_arranque": "Começa-se com o que existe: planilhas, sistemas que não conversam entre si e dados incompletos são o ponto de partida da maioria dos projetos.",
+    "cta_btn1": "Agendar chamada",
+    "cta_btn2": "Ver o Checkup",
+    "cta_mail": "hola@imberion.com",
+    "chk_cliente": "Do lado do cliente: uma conversa inicial, as respostas da equipe diretiva ao questionário e os dados solicitados.",
+    "chk_film_alt": "Seis cartões de descobertas se acomodam em uma matriz de 3 por 3 sobre um quadro azul-marinho; o de maior impacto e menor esforço fica em azul-petróleo.",
+    "chk_eje_y": "Impacto",
+    "chk_eje_x": "Esforço",
+    "chk_pasos": [
+      "A equipe diretiva responde ao questionário.",
+      "Respostas e dados viram descobertas, cada uma com seu caso de negócio.",
+      "Cada descoberta é posicionada na matriz por impacto e esforço.",
+      "A de maior impacto e menor esforço é a primeira iniciativa."
+    ],
+    "ind_ver": "Ver o setor",
+    "con_lead": "Nos dois modos, uma pessoa revisa o que os modelos propõem, contrasta com o que sabe do negócio e responde por cada recomendação antes que chegue à reunião comercial. Essa pessoa pode ser da Imberion ou da equipe do cliente, e é possível começar com a Imberion operando e passar a operação para a equipe quando estiver pronta.",
+    "ind_mueve_label": "Indicadores que movemos",
+    "ind_preg_label": "Algumas perguntas que resolvemos",
+    "chk_llamada": "Na primeira chamada, roda-se com a equipe um modelo de maturidade comercial, revisa-se o problema que mais custa à empresa e que dados existem, e decide-se se convém começar com o Checkup ou com um piloto delimitado.",
+    "ap_problemas": "Lojas que não convertem, promoções que não rendem, descontos sem contrapartida e clientes que vão embora sem aviso.",
+    "tec_titulo": "Casos de sucesso da tecnologia de piso",
+    "tec_tag": "Não exaustivo",
+    "tec_casos": [
+      {
+        "cifra": "+7%",
+        "unidad": "de ticket médio e 250% de retorno em três meses",
+        "ctx": "Varejista de eletrônicos de consumo · 92 lojas",
+        "p": "Perfil e comportamento do visitante medidos de forma contínua; piloto em cinco lojas e expansão para a rede completa."
+      },
+      {
+        "cifra": "+12%",
+        "unidad": "de vendas nas lojas piloto e 290% de retorno",
+        "ctx": "Rede de varejo de beleza · 230 lojas",
+        "p": "Análise de audiência com conteúdo direcionado por perfil de visitante em toda a rede."
+      },
+      {
+        "cifra": "+10%",
+        "unidad": "de prospects por mês, sem pessoal extra",
+        "ctx": "Marca global de cuidados pessoais · autosserviço na Cidade do México",
+        "p": "Tráfego por hora em uma ilha de demonstração, cruzado com a cobertura do promotor; sem vídeo e sem dados pessoais."
+      }
+    ],
+    "tec_pie": "Casos em que a tecnologia do Floor Signal foi aplicada, de forma parcial ou total.",
+    "ind_catalogo": "Ver as 26 ferramentas",
+    "con_recibe_l": "O cliente recebe"
   }
 }

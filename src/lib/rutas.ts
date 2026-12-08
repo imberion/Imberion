@@ -14,11 +14,11 @@ export const LOCALES_RUTA: readonly Locale[] = ['es', 'en', 'pt'] as const;
 export const LOCALE_RAIZ: Locale = 'es';
 
 /**
- * Idiomas publicados. EN y PT se siguen construyendo, pero hasta traducir el home v3 y las
- * fichas quedan sin selector, sin hreflang, con noindex y fuera del sitemap (Rodrigo, 2026-10-17).
- * Al traducir, se agregan aquí y todo lo demás se enciende solo.
+ * Idiomas publicados: con selector, hreflang, indexables y en el sitemap. EN y PT se publicaron
+ * el 2026-12-08, con el home v3 y las fichas traducidas (Rodrigo). Un locale que se quite de
+ * aquí se sigue construyendo, pero sale con noindex y fuera del sitemap.
  */
-export const LOCALES_PUBLICADOS: readonly Locale[] = ['es'] as const;
+export const LOCALES_PUBLICADOS: readonly Locale[] = ['es', 'en', 'pt'] as const;
 
 /** Segmentos de nivel 1 traducidos. La llave es el segmento canónico en español. */
 const SEGMENTOS: Record<string, Record<Locale, string>> = {

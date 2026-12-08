@@ -39,7 +39,8 @@ const LANG_HTML: Record<Locale, string> = { es: 'es-MX', en: 'en', pt: 'pt-BR' }
 const origen = Astro.site?.origin ?? 'https://www.imberion.com';
 const canonical = urlAbsoluta(origen, ruta(locale, rutaEs));
 const publicado = LOCALES_PUBLICADOS.includes(locale);
-const alternas = (LOCALES_PUBLICADOS.length > 1 ? LOCALES_PUBLICADOS : []).map((l) => ({
+// Una página con noindex vive en un solo idioma: no anuncia alternas.
+const alternas = (!noindex && LOCALES_PUBLICADOS.length > 1 ? LOCALES_PUBLICADOS : []).map((l) => ({
   hreflang: l,
   href: urlAbsoluta(origen, ruta(l, rutaEs)),
 }));
@@ -74,7 +75,7 @@ const alternas = (LOCALES_PUBLICADOS.length > 1 ? LOCALES_PUBLICADOS : []).map((
   </head>
   <body>
     <a class="skip-link" href="#contenido">{c.skip_to_content}</a>
-    <Nav locale={locale} rutaEs={rutaEs} />
+    <Nav locale={locale} rutaEs={rutaEs} sinIdiomas={noindex} />
     <main id="contenido">
       <slot />
     </main>
